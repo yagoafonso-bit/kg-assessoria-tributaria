@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Site K&amp;G Assessoria Tributária</title>
+<meta name="claude:search" content="Rascunho do site da K&amp;G Assessoria Tributária, em várias páginas: início com vídeo de cidade ao entardecer, serviços, como trabalhamos, honorário, reforma tributária, clientes, quem somos e contato. A pessoa navega pelo menu, mexe na calculadora do honorário, troca o ano da reforma e monta um pedido de diagnóstico. Visual empresarial em azul-marinho e laranja, com gavião na marca, fotos grandes e pouco texto. Site institucional de assessoria tributária.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js'</script>
+<style>
+:root{
+  --azul:#1C2366;--noite:#0B1033;--breu:#060920;
+  --laranja:#E0902E;--laranja-txt:#A85D06;
+  --fundo:#F4F5FA;--linha:#DADDEB;
+  --texto:#252A4A;--cinza:#5A6080;
+  --f:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:14px;--respiro:clamp(64px,9vw,120px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+body{margin:0;font:400 17px/1.6 var(--f);color:var(--texto);background:#fff;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;display:block}
+img{height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--laranja);outline-offset:3px}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.ico{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* texto */
+.rot{font:700 12.5px/1.3 var(--f);letter-spacing:.22em;text-transform:uppercase;color:var(--laranja)}
+.clara .rot{color:var(--laranja-txt)}
+h1,h2{font-weight:800;letter-spacing:-.035em;text-wrap:balance}
+h1{font-size:clamp(40px,6.2vw,86px);line-height:1.0}
+h2{font-size:clamp(30px,4vw,54px);line-height:1.05;color:var(--azul)}
+h2 em,h1 em{font-style:normal;color:var(--laranja)}
+h3{font:800 21px/1.2 var(--f);letter-spacing:-.015em;color:var(--azul)}
+.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:var(--cinza);max-width:46ch}
+.bloco{padding-block:var(--respiro)}
+.cinza{background:var(--fundo)}
+.cab{display:flex;align-items:flex-end;justify-content:space-between;gap:24px 48px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,56px)}
+.cab h2{margin-top:14px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 15px/1 var(--f);text-decoration:none;padding:17px 26px;border-radius:999px;border:2px solid var(--laranja);background:var(--laranja);color:var(--noite);cursor:pointer;transition:transform .15s,background .15s,color .15s,border-color .15s}
+.btn:hover{background:#F2A74A;border-color:#F2A74A;transform:translateY(-1px)}
+.btn .ico{width:18px;height:18px;stroke-width:2.2}
+.btn.vaz{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn.vaz:hover{background:#fff;border-color:#fff;color:var(--noite)}
+.btn.azul{background:var(--azul);border-color:var(--azul);color:#fff}
+.btn.azul:hover{background:var(--noite);border-color:var(--noite)}
+.acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+
+/* marca */
+.marca{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.marca .g{width:56px;aspect-ratio:642/527;flex:none}
+.marca .kg{height:34px;aspect-ratio:392/189;overflow:hidden;flex:none;position:relative}
+.marca .kg img{height:100%;width:auto;max-width:none}
+.marca .kg .esc{position:absolute;inset:0;opacity:0}
+.marca .nome{font:700 10px/1.5 var(--f);letter-spacing:.24em;text-transform:uppercase;padding-left:12px;border-left:2px solid var(--laranja)}
+.selo{position:relative;aspect-ratio:900/599;width:min(100%,300px);color:#fff}
+.selo img{position:absolute;left:0;bottom:0;width:100%}
+.selo .g{position:absolute;top:0;left:40.2%;width:57.4%;aspect-ratio:642/527}
+
+/* topo */
+.topo{position:fixed;inset:0 0 auto 0;z-index:40;color:#fff;transition:background .25s,color .25s,box-shadow .25s}
+.topo .wrap{display:flex;align-items:center;gap:22px;height:84px;transition:height .25s}
+.topo nav{display:flex;gap:4px;margin-left:auto}
+.topo nav a{font:600 14.5px/1 var(--f);white-space:nowrap;text-decoration:none;padding:11px 13px;border-radius:999px;transition:background .15s}
+.topo nav a:hover{background:rgba(255,255,255,.14)}
+.topo nav a[aria-current]{background:rgba(255,255,255,.18)}
+.topo .btn{padding:13px 20px;font-size:14px}
+.topo.solida{background:rgba(255,255,255,.97);backdrop-filter:blur(8px);color:var(--azul);box-shadow:0 1px 0 var(--linha)}
+.topo.solida .wrap{height:68px}
+.topo.solida nav a:hover{background:var(--fundo)}
+.topo.solida nav a[aria-current]{background:var(--azul);color:#fff}
+.topo.solida .kg .cla{opacity:0}
+.topo.solida .kg .esc{opacity:1}
+.topo nav .so-cel{display:none}
+.menu-b{display:none;margin-left:auto;width:46px;height:46px;border-radius:50%;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;align-items:center;justify-content:center}
+
+/* fundo com vídeo ou foto */
+.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.veu{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(6,9,32,.86) 0%,rgba(6,9,32,.55) 48%,rgba(6,9,32,.18) 100%),linear-gradient(180deg,rgba(6,9,32,.5) 0%,rgba(6,9,32,0) 28%,rgba(6,9,32,.1) 60%,rgba(6,9,32,.88) 100%)}
+
+/* abertura */
+.hero{position:relative;min-height:clamp(680px,100vh,980px);display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:var(--breu);overflow:hidden}
+.hero-c{position:relative;z-index:2;padding-block:150px 56px}
+.hero h1{margin-top:22px;max-width:13ch}
+.hero .sub{margin-top:26px;font:500 clamp(18px,1.7vw,23px)/1.4 var(--f);color:#E4E7F7;max-width:30ch}
+.hero .sub b{color:#fff;font-weight:800}
+.hero-gav{position:absolute;z-index:1;right:3%;top:15%;width:min(42vw,600px);aspect-ratio:642/527;color:#fff;opacity:.94;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
+.fatos{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.22)}
+.fatos li{padding:26px 26px 34px 0}
+.fatos li+li{padding-left:26px;border-left:1px solid rgba(255,255,255,.22)}
+.fatos b{display:block;font:800 clamp(30px,3.4vw,46px)/1 var(--f);letter-spacing:-.03em;color:var(--laranja)}
+.fatos span{display:block;margin-top:8px;font-size:14.5px;line-height:1.4;color:#D5D9EE}
+
+/* capa das páginas internas */
+.capa{position:relative;min-height:min(64vh,560px);display:flex;align-items:flex-end;color:#fff;background:var(--breu);overflow:hidden}
+.capa .wrap{position:relative;z-index:2;padding-block:150px 56px}
+.capa h1{font-size:clamp(40px,6vw,80px);margin-top:16px}
+.capa p.sub{margin-top:18px;font:500 clamp(17px,1.6vw,21px)/1.45 var(--f);color:#E4E7F7;max-width:38ch}
+
+/* peças grandes com imagem */
+.tiles{display:grid;gap:18px;grid-template-columns:repeat(3,1fr)}
+.tiles.q4{grid-template-columns:repeat(4,1fr)}
+.tile{position:relative;display:flex;align-items:flex-end;min-height:440px;border-radius:var(--r);overflow:hidden;color:#fff;text-decoration:none;background:var(--noite);isolation:isolate}
+.tiles.q4 .tile{min-height:360px}
+.tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,9,32,0) 30%,rgba(6,9,32,.9) 100%)}
+.tile:hover img,.tile:hover video{transform:scale(1.06)}
+.tile .tc{padding:26px;width:100%}
+.tile .n{font:700 12px/1 var(--f);letter-spacing:.2em;text-transform:uppercase;color:var(--laranja)}
+.tile b{display:block;margin-top:10px;font:800 clamp(22px,2.1vw,30px)/1.1 var(--f);letter-spacing:-.02em}
+.tile .d{display:block;margin-top:8px;font-size:15px;line-height:1.4;color:#D5D9EE}
+.tile .vai{position:absolute;top:20px;right:20px;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.16);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;transition:background .2s,color .2s}
+.tile:hover .vai{background:var(--laranja);color:var(--noite)}
+.tile .vai .ico{width:20px;height:20px;stroke-width:2.2}
+
+/* faixa de clientes */
+.faixa-cli{background:var(--noite);color:#fff;padding-block:54px 60px;overflow:hidden}
+.faixa-cli .cab{margin-bottom:34px}
+.faixa-cli p.t{font:700 13px/1.3 var(--f);letter-spacing:.2em;text-transform:uppercase;color:#AEB4D6}
+.faixa-cli a.ver{font:700 14px/1 var(--f);color:var(--laranja);text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.corre{display:flex;gap:72px;width:max-content;align-items:center;animation:corre 46s linear infinite}
+.corre img{height:46px;width:auto;opacity:.9;flex:none}
+.corre:hover{animation-play-state:paused}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* faixa do número grande */
+.vinte{position:relative;color:#fff;background:var(--breu);overflow:hidden;isolation:isolate}
+.vinte .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(72px,10vw,140px);position:relative;z-index:2}
+.vinte .num{font:800 clamp(120px,22vw,300px)/.8 var(--f);letter-spacing:-.06em;color:var(--laranja)}
+.vinte .num sup{font-size:.34em;vertical-align:top;position:relative;top:.12em;margin-right:.04em}
+.vinte h2{color:#fff;max-width:13ch}
+.vinte p{margin-top:18px;color:#D5D9EE;max-width:36ch;font-size:19px}
+.vinte .veu{background:linear-gradient(90deg,rgba(6,9,32,.93),rgba(6,9,32,.6))}
+
+/* serviços */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
+.duo+.duo{margin-top:clamp(56px,8vw,110px)}
+.duo.inv .foto{order:2}
+.foto{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:5/4;background:var(--noite)}
+.foto img,.foto video{width:100%;height:100%;object-fit:cover}
+.foto .tag{position:absolute;left:18px;top:18px;background:var(--laranja);color:var(--noite);font:800 12px/1 var(--f);letter-spacing:.14em;text-transform:uppercase;padding:10px 14px;border-radius:999px}
+.duo h2{margin-top:14px}
+.duo .lead{margin-top:16px}
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.chips li{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--linha);border-radius:12px;font:600 15px/1.25 var(--f);color:var(--azul);background:#fff}
+.chips .ico{color:var(--laranja-txt)}
+.nao{background:var(--noite);color:#fff}
+.nao h2{color:#fff}
+.nao ul{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.nao li{display:flex;gap:16px;align-items:center;padding:26px;border:1px solid rgba(255,255,255,.16);border-radius:var(--r);font:700 18px/1.25 var(--f)}
+.nao .x{width:44px;height:44px;border-radius:50%;background:rgba(224,144,46,.16);color:var(--laranja);display:flex;align-items:center;justify-content:center;flex:none}
+
+/* método */
+.passos{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:p;position:relative}
+.passos::before{content:"";position:absolute;left:0;right:0;top:35px;height:2px;background:var(--linha)}
+.passos li{position:relative;padding-right:22px;counter-increment:p}
+.passos .b{width:72px;height:72px;border-radius:50%;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center;position:relative;box-shadow:0 0 0 8px #fff}
+.cinza .passos .b{box-shadow:0 0 0 8px var(--fundo)}
+.passos .b .ico{width:30px;height:30px}
+.passos li::after{content:"0" counter(p);position:absolute;right:22px;top:6px;font:800 54px/1 var(--f);letter-spacing:-.04em;color:rgba(28,35,102,.09)}
+.passos h3{margin-top:26px}
+.passos p{margin-top:8px;font-size:15.5px;line-height:1.45;color:var(--cinza)}
+.passos .prazo{display:inline-block;margin-top:14px;font:700 12px/1 var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--laranja-txt);background:#FBF1E2;padding:8px 11px;border-radius:999px}
+.frase{position:relative;color:#fff;background:var(--breu);overflow:hidden;isolation:isolate}
+.frase .wrap{position:relative;z-index:2;padding-block:clamp(80px,11vw,150px)}
+.frase blockquote{margin:0;font:800 clamp(28px,4vw,56px)/1.08 var(--f);letter-spacing:-.03em;max-width:19ch}
+.frase blockquote em{font-style:normal;color:var(--laranja)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.cartao{padding:30px;border-radius:var(--r);background:#fff;border:1px solid var(--linha)}
+.cartao .bola{width:58px;height:58px;border-radius:16px;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center}
+.cartao .bola .ico{width:28px;height:28px}
+.cartao h3{margin-top:22px}
+.cartao p{margin-top:8px;font-size:15.5px;line-height:1.45;color:var(--cinza)}
+
+/* honorário */
+.quatro{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.preco{padding:28px;border-radius:var(--r);background:var(--azul);color:#fff;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}
+.preco:nth-child(2){background:var(--laranja);color:var(--noite)}
+.preco:nth-child(3){background:var(--noite)}
+.preco:nth-child(4){background:var(--fundo);color:var(--azul);border:1px solid var(--linha)}
+.preco span{font:700 12px/1.3 var(--f);letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+.preco b{display:block;font:800 clamp(24px,2.3vw,32px)/1.08 var(--f);letter-spacing:-.025em}
+.calc{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.calc .painel{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:clamp(24px,3vw,40px);box-shadow:0 24px 60px -30px rgba(11,16,51,.35)}
+.ctrl{display:block;font:700 15px/1.3 var(--f);color:var(--azul)}
+.ctrl+.ctrl{margin-top:22px}
+.ctrl output{float:right;color:var(--laranja-txt);font-weight:800}
+.ctrl input{display:block;width:100%;margin-top:12px;accent-color:var(--azul)}
+.barra{display:flex;height:64px;border-radius:12px;overflow:hidden;margin-top:30px;background:var(--fundo)}
+.barra i{display:block;transition:width .25s}
+#b-ace{background:var(--azul)}#b-rec{background:var(--laranja)}#b-nao{background:#C9CDE2}
+.leg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.leg li{font-size:13.5px;line-height:1.35;color:var(--cinza)}
+.leg b{display:block;font:800 26px/1 var(--f);color:var(--azul);letter-spacing:-.02em;margin-bottom:6px}
+.leg li::before{content:"";display:block;width:26px;height:6px;border-radius:3px;margin-bottom:10px;background:var(--azul)}
+.leg li:nth-child(2)::before{background:var(--laranja)}
+.leg li:nth-child(3)::before{background:#C9CDE2}
+
+/* reforma */
+.reforma{position:relative;color:#fff;background:var(--breu);overflow:hidden;isolation:isolate}
+.reforma .veu{background:linear-gradient(180deg,rgba(6,9,32,.9),rgba(6,9,32,.8))}
+.reforma .wrap{position:relative;z-index:2}
+.anos{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.anos button{appearance:none;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;border-radius:var(--r);padding:20px 18px;text-align:left;cursor:pointer;font:inherit;transition:background .2s,border-color .2s,color .2s}
+.anos button b{display:block;font:800 clamp(22px,2.6vw,34px)/1 var(--f);letter-spacing:-.03em}
+.anos button span{display:block;margin-top:8px;font-size:13.5px;color:#C3C8E4}
+.anos button:hover{background:rgba(255,255,255,.14)}
+.anos button[aria-selected=true]{background:var(--laranja);border-color:var(--laranja);color:var(--noite)}
+.anos button[aria-selected=true] span{color:var(--noite)}
+.ano{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:18px}
+.ano>div{border-radius:var(--r);padding:clamp(24px,3vw,40px);background:rgba(255,255,255,.08);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.16)}
+.ano h3{color:#fff;font-size:clamp(24px,2.6vw,34px)}
+.ano p{margin-top:14px;color:#DFE2F4;font-size:16.5px;line-height:1.55}
+.ano .kg-faz{background:#fff;color:var(--texto);border-color:#fff}
+.ano .kg-faz p{color:var(--texto)}
+.fonte{font-size:13px;line-height:1.5;color:#AEB4D6;margin-top:22px;max-width:90ch}
+.clara .fonte{color:var(--cinza)}
+
+/* clientes */
+.mural{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.mural li{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;border-radius:var(--r);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);padding:22px;transition:background .2s,transform .2s}
+.mural li:hover{background:rgba(255,255,255,.13);transform:translateY(-3px)}
+.mural img{max-height:58px;max-width:100%;width:auto;height:auto}
+.escura{background:var(--noite);color:#fff}
+.escura h2{color:#fff}
+.escura .lead{color:#C3C8E4}
+
+/* quem somos */
+.socios{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.socio{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--fundo);isolation:isolate}
+.socio img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.socio:hover img{transform:scale(1.04)}
+.socio::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,9,32,0) 55%,rgba(6,9,32,.88))}
+.socio figcaption{position:absolute;left:24px;bottom:22px;z-index:1;color:#fff}
+.socio b{display:block;font:800 28px/1 var(--f);letter-spacing:-.02em}
+.socio span{display:block;margin-top:6px;font:700 12px/1 var(--f);letter-spacing:.2em;text-transform:uppercase;color:var(--laranja)}
+
+/* contato */
+.contato{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,5vw,80px);align-items:start}
+.dados{display:grid;gap:0;margin-top:32px}
+.dados div{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--linha)}
+.dados .ico{color:var(--laranja-txt);margin-top:2px}
+.dados dt{font:700 12px/1.2 var(--f);letter-spacing:.16em;text-transform:uppercase;color:var(--cinza)}
+.dados dd{font:600 16.5px/1.4 var(--f);color:var(--azul);margin-top:4px}
+.pedido{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:clamp(24px,3vw,40px);box-shadow:0 24px 60px -30px rgba(11,16,51,.35)}
+.pedido label{display:block;font:700 13px/1.2 var(--f);color:var(--azul)}
+.pedido .tudo{grid-column:1/-1}
+.pedido input,.pedido select,.pedido textarea{display:block;width:100%;margin-top:8px;font:500 16px/1.3 var(--f);color:var(--texto);padding:14px 15px;border:1.5px solid var(--linha);border-radius:10px;background:var(--fundo)}
+.pedido textarea{min-height:104px;resize:vertical}
+.pedido input:focus,.pedido select:focus,.pedido textarea:focus{outline:0;border-color:var(--azul);background:#fff}
+.aviso{font-size:13px;line-height:1.45;color:var(--cinza)}
+.retorno{grid-column:1/-1;background:var(--fundo);border-radius:12px;padding:20px}
+.retorno pre{white-space:pre-wrap;font:500 14.5px/1.5 var(--f);margin:10px 0 16px;color:var(--texto)}
+
+/* chamada final e rodapé */
+.chama{position:relative;color:#fff;background:var(--breu);overflow:hidden;isolation:isolate}
+.chama .wrap{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;padding-block:clamp(64px,8vw,104px)}
+.chama h2{color:#fff;max-width:16ch}
+body[data-pg=contato] .chama{display:none}
+.rodape{background:var(--breu);color:#AEB4D6;padding-block:56px 34px;font-size:14.5px}
+.rodape .wrap{display:grid;grid-template-columns:1.2fr 1fr 1.2fr;gap:36px}
+.rodape h3{color:#fff;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px}
+.rodape li+li{margin-top:9px}
+.rodape a{text-decoration:none}
+.rodape a:hover{color:#fff}
+.rodape .fim{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;font-size:13px;line-height:1.55}
+
+/* entrada suave */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none;transition:none}
+  .corre{animation:none;flex-wrap:wrap;justify-content:center;width:min(1240px,100% - 48px);margin-inline:auto;gap:36px 56px}
+  .corre [aria-hidden]{display:none}
+  .tile img,.socio img{transition:none}
+}
+
+@media (max-width:1100px){
+  .topo nav{position:fixed;inset:0;background:var(--noite);color:#fff;flex-direction:column;justify-content:center;align-items:flex-start;padding:24px 32px;gap:6px;transform:translateY(-102%);transition:transform .3s;z-index:-1}
+  .topo nav a{font-size:26px;font-weight:800;padding:12px 6px;letter-spacing:-.02em}
+  .topo.solida nav a[aria-current]{background:transparent;color:var(--laranja)}
+  .topo nav a[aria-current]{background:transparent;color:var(--laranja)}
+  .topo nav .so-cel{display:block}
+  .topo.aberta nav{transform:none}
+  .topo.aberta{color:#fff;background:transparent;box-shadow:none}
+  .topo.aberta .kg .cla{opacity:1}.topo.aberta .kg .esc{opacity:0}
+  .menu-b{display:inline-flex}
+  .topo .btn{display:none}
+}
+@media (max-width:900px){
+  .hero-gav{width:62vw;top:92px;right:-8%;opacity:.3}
+  .fatos{grid-template-columns:1fr 1fr}
+  .fatos li:nth-child(3){padding-left:0;border-left:0}
+  .fatos li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}
+  .tiles,.tiles.q4{grid-template-columns:1fr 1fr}
+  .tile,.tiles.q4 .tile{min-height:300px}
+  .tiles>.tile:first-child:nth-last-child(3){grid-column:1/-1}
+  .duo,.calc,.contato,.ano{grid-template-columns:1fr}
+  .duo.inv .foto{order:0}
+  .nao ul,.tres,.socios{grid-template-columns:1fr}
+  .socios{grid-template-columns:1fr 1fr}
+  .quatro{grid-template-columns:1fr 1fr}
+  .passos{grid-template-columns:1fr;gap:34px}
+  .passos::before{left:35px;right:auto;top:0;bottom:0;width:2px;height:auto}
+  .passos li{padding:0 0 0 96px;min-height:72px}
+  .passos .b{position:absolute;left:0;top:0}
+  .passos h3{margin-top:4px}
+  .passos li::after{display:none}
+  .anos{grid-template-columns:repeat(5,minmax(132px,1fr));overflow-x:auto;padding-bottom:6px}
+  .mural{grid-template-columns:repeat(2,1fr)}
+  .vinte .wrap{grid-template-columns:1fr}
+  .rodape .wrap{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{width:calc(100% - 36px)}
+  .marca .nome{display:none}
+  .tiles,.tiles.q4,.socios,.quatro,.chips,.pedido{grid-template-columns:1fr}
+  .tiles>.tile:first-child:nth-last-child(3){grid-column:auto}
+  .pedido .tudo{grid-column:auto}
+  .leg{grid-template-columns:1fr}
+  .corre img{height:36px}
+  .corre{gap:48px}
+}
+</style>
+</head>
+<body data-pg="inicio">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gaviao" viewBox="0 0 642 527"><path fill="currentColor" fill-rule="evenodd" d="M630.2 0.8C630.0 0.4 629.7 0.1 629.2 0.0C628.8 -0.1 629.2 -1.2 627.5 0.2C625.8 1.8 621.2 6.7 618.8 9.0C616.2 11.3 616.5 11.1 612.5 14.2C608.5 17.4 600.2 23.8 594.5 27.8C588.8 31.7 585.4 33.6 578.2 37.8C571.1 41.9 563.5 46.4 551.8 52.5C540.0 58.6 518.2 69.4 507.8 74.5C497.3 79.6 493.6 81.3 489.2 83.2C484.9 85.2 484.5 84.9 481.5 86.2C478.5 87.6 474.4 90.0 471.2 91.5C468.1 93.0 465.4 93.7 462.5 95.0C459.6 96.3 458.9 97.3 454.0 99.5C449.1 101.7 439.3 105.5 433.2 108.2C427.2 111.0 420.7 114.3 417.5 115.8C414.3 117.2 420.0 114.1 414.0 116.8C408.0 119.4 390.2 128.0 381.8 131.8C373.3 135.5 367.9 137.3 363.5 139.2C359.1 141.2 357.2 142.7 355.5 143.5C353.8 144.3 357.7 141.7 353.2 144.0C348.8 146.3 334.7 154.0 328.8 157.5C322.8 161.0 321.3 162.0 317.5 164.8C313.7 167.5 311.0 169.0 305.8 173.8C300.5 178.5 293.6 184.9 286.0 193.2C278.4 201.6 267.0 216.0 260.0 223.8C253.0 231.5 248.2 236.0 244.0 240.0C239.8 244.0 237.9 245.4 234.5 248.0C231.1 250.6 227.5 253.5 223.5 255.8C219.5 258.0 215.7 259.9 210.8 261.5C205.8 263.1 197.2 264.9 194.0 265.5C190.8 266.1 192.3 265.5 191.8 265.2C191.2 265.0 190.7 264.7 190.8 264.2C190.8 263.8 190.9 263.2 192.2 262.5C193.6 261.8 197.3 260.9 198.8 260.2C200.2 259.6 200.5 259.2 200.8 258.8C201.0 258.3 202.1 258.0 200.5 257.5C198.9 257.0 198.1 256.2 191.0 256.0C183.9 255.8 166.5 255.8 157.8 256.2C149.0 256.8 144.5 258.0 138.5 259.0C132.5 260.0 126.7 261.3 121.8 262.5C116.8 263.7 114.5 264.2 108.8 266.0C103.0 267.8 93.7 270.8 87.0 273.5C80.3 276.2 73.9 279.4 68.8 282.0C63.6 284.6 60.0 286.5 56.0 289.2C52.0 292.0 47.3 295.7 44.5 298.2C41.7 300.8 40.3 302.8 39.0 304.8C37.7 306.8 37.0 307.9 36.5 310.2C36.0 312.6 37.4 315.7 36.0 318.8C34.6 321.8 29.8 326.2 28.0 328.8C26.2 331.3 26.1 332.1 25.5 334.0C24.9 335.9 24.5 338.0 24.5 340.2C24.5 342.5 24.9 345.4 25.5 347.5C26.1 349.6 26.8 351.0 28.0 352.8C29.2 354.5 31.6 356.8 33.0 357.8C34.4 358.8 35.8 358.8 36.5 358.8C37.2 358.8 37.2 358.8 37.2 357.8C37.3 356.7 36.8 354.1 37.0 352.5C37.2 350.9 37.9 349.5 38.8 348.2C39.6 347.0 40.6 345.9 42.2 344.8C43.9 343.6 46.8 342.1 48.5 341.5C50.2 340.9 51.5 340.9 52.8 341.2C54.0 341.6 55.4 342.5 56.2 343.5C57.1 344.5 57.5 345.4 57.8 347.0C58.0 348.6 58.2 350.1 57.8 353.0C57.3 355.9 55.6 362.0 55.2 364.5C54.9 367.0 55.2 367.3 55.5 368.2C55.8 369.2 56.6 369.9 57.2 370.2C57.9 370.6 58.2 370.8 59.2 370.5C60.2 370.2 60.7 370.5 63.2 368.5C65.8 366.5 71.9 360.4 74.8 358.2C77.6 356.1 78.3 356.4 80.2 355.8C82.2 355.1 83.9 354.7 86.5 354.5C89.1 354.3 93.0 354.3 96.0 354.5C99.0 354.7 100.2 354.6 104.2 355.8C108.2 356.9 115.3 359.2 120.0 361.2C124.7 363.3 130.1 366.5 132.5 368.0C134.9 369.5 134.2 369.3 134.5 370.0C134.8 370.7 135.7 370.5 134.0 372.2C132.3 374.0 127.1 377.9 124.5 380.2C121.9 382.6 120.3 384.2 118.5 386.2C116.7 388.3 116.1 388.9 113.5 392.5C110.9 396.1 105.1 404.4 102.8 408.0C100.4 411.6 100.2 412.1 99.2 414.0C98.3 415.9 97.5 418.5 97.2 419.5C97.0 420.5 97.5 420.0 98.0 419.8C98.5 419.5 98.0 420.5 100.0 418.2C102.0 416.0 108.0 409.0 110.2 406.5C112.5 404.0 112.9 403.9 113.8 403.2C114.6 402.6 114.5 402.7 115.5 402.5C116.5 402.3 118.5 401.9 119.8 402.2C121.0 402.6 122.3 403.9 123.0 404.8C123.7 405.6 124.0 405.9 124.0 407.2C124.0 408.6 123.8 411.1 123.2 412.8C122.7 414.4 122.0 415.5 120.8 417.2C119.5 419.0 118.5 420.6 116.0 423.0C113.5 425.4 108.0 430.3 106.0 431.8C104.0 433.2 105.2 432.2 104.0 431.8C102.8 431.3 100.1 429.5 98.8 429.0C97.4 428.5 97.5 428.0 95.8 428.5C94.0 429.0 90.1 431.1 88.2 431.8C86.4 432.4 85.7 432.5 84.5 432.2C83.3 432.0 82.0 431.2 81.0 430.5C80.0 429.8 80.2 430.5 78.5 428.0C76.8 425.5 72.5 418.5 70.5 415.8C68.5 413.0 67.7 412.5 66.2 411.2C64.8 410.0 63.2 408.9 62.0 408.2C60.8 407.6 62.0 407.6 59.0 407.5C56.0 407.4 47.4 407.3 44.0 407.5C40.6 407.7 40.3 407.8 38.5 408.5C36.7 409.2 34.8 410.2 33.0 411.5C31.2 412.8 29.0 415.2 28.0 416.5C27.0 417.8 27.0 418.5 26.8 419.5C26.5 420.5 26.7 421.7 26.8 422.2C26.8 422.8 26.9 422.7 27.2 422.8C27.6 422.8 28.0 422.9 28.8 422.5C29.5 422.1 30.6 421.0 32.0 420.2C33.4 419.5 35.8 418.4 37.2 418.0C38.8 417.6 40.0 417.9 41.0 418.0C42.0 418.1 41.9 417.9 43.2 418.8C44.6 419.6 46.8 422.2 49.0 423.2C51.2 424.2 54.7 424.1 56.2 424.8C57.8 425.4 58.0 426.5 58.5 427.2C59.0 428.0 59.2 428.8 59.0 429.2C58.8 429.8 58.1 430.1 57.5 430.2C56.9 430.4 57.6 430.7 55.2 430.2C52.9 429.8 48.3 428.2 43.5 427.8C38.7 427.3 31.6 426.7 26.5 427.5C21.4 428.3 16.1 431.2 12.8 432.8C9.4 434.3 8.1 435.3 6.5 436.8C4.9 438.2 3.9 439.9 3.0 441.2C2.1 442.6 1.8 443.4 1.2 444.8C0.8 446.1 0.2 447.9 0.0 449.5C-0.2 451.1 0.0 453.3 0.2 454.5C0.5 455.7 0.7 456.1 1.2 456.8C1.8 457.4 2.9 459.3 3.8 458.2C4.6 457.2 5.5 452.5 6.5 450.5C7.5 448.5 8.8 447.5 10.0 446.5C11.2 445.5 12.6 444.7 13.8 444.2C14.9 443.8 15.8 443.8 17.0 444.0C18.2 444.2 19.4 445.4 21.0 445.8C22.6 446.1 25.4 446.0 26.5 446.2C27.6 446.5 27.5 446.8 27.8 447.2C28.0 447.7 28.1 447.7 27.8 449.0C27.4 450.3 25.9 452.9 25.5 455.0C25.1 457.1 24.8 459.4 25.2 461.5C25.7 463.6 27.1 466.1 28.0 467.5C28.9 468.9 29.6 469.5 30.5 470.0C31.4 470.5 32.7 470.8 33.2 470.8C33.8 470.8 34.0 470.9 34.0 470.0C34.0 469.1 33.1 466.8 33.0 465.2C32.9 463.7 32.8 462.3 33.2 460.8C33.8 459.2 35.2 457.0 36.0 456.0C36.8 455.0 36.7 454.9 38.2 454.5C39.8 454.1 43.0 454.5 45.5 453.8C48.0 453.0 50.9 450.4 53.5 449.8C56.1 449.1 58.9 449.4 61.0 449.8C63.1 450.1 64.4 451.2 66.0 451.8C67.6 452.2 68.8 452.1 70.5 452.8C72.2 453.4 74.8 454.5 76.2 455.5C77.7 456.5 78.4 456.6 79.0 458.5C79.6 460.4 79.2 464.8 79.8 466.8C80.3 468.7 81.9 469.2 82.5 470.2C83.1 471.2 83.5 471.8 83.2 472.8C83.0 473.7 83.0 474.8 81.2 476.0C79.5 477.2 75.0 479.0 73.0 480.2C71.0 481.5 70.6 482.3 69.5 483.8C68.4 485.2 67.0 487.2 66.2 488.8C65.5 490.2 65.2 491.0 65.0 492.8C64.8 494.5 64.9 497.9 65.0 499.5C65.1 501.1 65.2 501.4 65.8 502.5C66.3 503.6 67.8 505.6 68.5 506.2C69.2 506.9 69.8 506.7 70.2 506.5C70.7 506.3 70.9 506.3 71.0 505.2C71.1 504.2 70.9 501.5 71.0 500.2C71.1 499.0 71.2 498.7 71.8 497.5C72.3 496.3 73.4 494.4 74.5 493.2C75.6 492.1 76.8 491.0 78.2 490.5C79.7 490.0 81.8 490.1 83.0 490.2C84.2 490.4 84.8 491.1 85.8 491.2C86.8 491.4 87.6 491.5 89.0 491.2C90.4 491.0 92.4 490.6 94.2 489.5C96.1 488.4 98.4 485.7 100.0 484.8C101.6 483.8 103.0 484.1 104.0 484.0C105.0 483.9 105.8 484.0 106.2 484.2C106.8 484.5 106.9 485.1 107.0 485.5C107.1 485.9 107.5 485.7 106.8 486.8C106.0 487.8 104.1 489.6 102.5 492.0C100.9 494.4 98.2 499.0 97.0 501.2C95.8 503.5 95.7 503.9 95.2 505.5C94.8 507.1 94.3 508.9 94.2 510.8C94.2 512.6 94.6 514.9 95.0 516.5C95.4 518.1 95.6 519.1 96.5 520.5C97.4 521.9 99.1 523.7 100.2 524.8C101.4 525.8 102.9 526.5 103.5 526.8C104.1 527.0 103.1 526.4 103.8 526.2C104.4 526.1 107.4 526.3 107.5 526.0C107.6 525.7 105.0 525.0 104.5 524.2C104.0 523.5 105.0 522.9 104.8 521.8C104.5 520.6 103.5 518.3 103.2 517.2C103.0 516.2 102.9 516.7 103.2 515.5C103.6 514.3 105.1 511.4 105.5 510.2C105.9 509.1 104.8 509.1 105.5 508.8C106.2 508.4 108.7 508.7 109.8 508.2C110.8 507.8 111.2 506.6 112.0 506.2C112.8 505.9 113.3 506.8 114.2 506.2C115.2 505.7 116.7 504.5 117.8 503.0C118.8 501.5 119.7 498.8 120.8 497.2C121.8 495.7 122.5 494.9 124.2 493.8C126.0 492.6 128.6 491.3 131.2 490.5C133.9 489.7 138.0 489.0 140.0 488.8C142.0 488.5 141.8 488.6 143.5 489.0C145.2 489.4 148.5 489.6 150.2 491.2C152.0 492.9 152.9 497.1 154.0 498.8C155.1 500.4 155.7 500.5 156.8 501.2C157.8 502.0 159.6 502.2 160.5 503.0C161.4 503.8 162.0 504.5 162.2 505.8C162.5 507.0 162.3 509.1 161.8 510.8C161.2 512.4 160.0 514.2 159.0 515.5C158.0 516.8 156.5 517.8 156.0 518.5C155.5 519.2 155.5 519.2 155.8 519.5C156.0 519.8 157.0 520.4 157.8 520.5C158.5 520.6 158.8 520.8 160.0 520.2C161.2 519.8 163.5 518.8 165.2 517.5C167.0 516.2 169.1 514.0 170.2 512.5C171.4 511.0 171.7 510.2 172.2 508.8C172.8 507.3 173.4 506.4 173.5 503.8C173.6 501.1 173.0 495.0 172.8 492.8C172.5 490.5 172.3 490.8 172.0 490.0C171.7 489.2 171.8 489.1 170.8 487.8C169.7 486.4 166.5 483.1 165.5 481.8C164.5 480.4 164.9 481.0 164.8 479.8C164.6 478.5 164.4 475.8 164.8 474.2C165.1 472.8 165.6 472.1 166.8 470.8C167.9 469.4 169.1 467.8 171.8 466.0C174.4 464.2 180.4 461.1 182.8 460.0C185.1 458.9 185.3 459.2 186.0 459.2C186.7 459.3 186.9 459.7 187.0 460.5C187.1 461.3 186.4 463.2 186.5 464.0C186.6 464.8 187.3 464.8 187.8 465.0C188.2 465.2 188.1 465.3 189.2 465.0C190.4 464.7 193.0 463.5 194.5 463.0C196.0 462.5 196.8 462.8 198.5 462.2C200.2 461.7 200.3 461.9 204.5 459.8C208.7 457.6 220.0 451.1 223.5 449.5C227.0 447.9 224.2 449.0 225.5 450.2C226.8 451.5 228.5 454.5 231.0 457.0C233.5 459.5 237.5 462.8 240.2 465.0C243.0 467.2 245.2 468.5 247.8 470.0C250.3 471.5 254.0 473.5 255.8 474.2C257.5 475.0 257.7 474.8 258.2 474.8C258.8 474.8 259.0 474.7 259.2 474.2C259.5 473.8 260.4 475.2 259.8 472.2C259.1 469.3 256.0 459.7 255.2 456.8C254.5 453.8 255.0 455.2 255.2 454.8C255.5 454.3 255.9 453.2 256.8 454.0C257.6 454.8 259.1 457.2 260.5 459.8C261.9 462.3 263.6 466.8 265.0 469.2C266.4 471.8 267.8 473.2 268.8 474.8C269.7 476.3 269.7 477.4 270.5 478.8C271.3 480.1 272.5 481.8 273.5 482.8C274.5 483.7 273.6 483.4 276.2 484.5C278.9 485.6 285.4 488.2 289.2 489.5C293.1 490.8 297.0 491.8 299.5 492.2C302.0 492.7 303.1 492.4 304.0 492.2C304.9 492.1 304.7 492.2 304.8 491.5C304.8 490.8 306.4 492.2 304.2 488.2C302.1 484.2 294.3 471.6 292.0 467.5C289.7 463.4 290.7 464.3 290.5 463.5C290.3 462.7 290.6 462.7 291.0 462.8C291.4 462.8 291.7 462.7 292.8 463.8C293.8 464.8 295.2 466.2 297.5 469.0C299.8 471.8 302.8 476.4 306.2 480.8C309.8 485.1 315.8 492.5 318.5 495.2C321.2 498.0 320.8 496.5 322.5 497.0C324.2 497.5 324.0 497.8 328.5 498.0C333.0 498.2 345.0 498.2 349.5 498.0C354.0 497.8 354.2 497.4 355.5 497.0C356.8 496.6 356.8 496.0 357.0 495.5C357.2 495.0 357.9 495.3 356.8 494.0C355.6 492.7 352.6 489.7 350.2 487.5C347.9 485.3 345.1 483.4 342.5 481.0C339.9 478.6 336.7 475.2 334.8 473.0C332.8 470.8 331.6 469.1 331.0 468.0C330.4 466.9 330.6 466.5 331.0 466.2C331.4 466.0 331.9 466.0 333.2 466.5C334.6 467.0 335.6 466.9 339.0 469.2C342.4 471.6 349.7 477.9 353.8 480.8C357.8 483.6 360.6 485.0 363.5 486.5C366.4 488.0 368.3 489.1 371.0 489.8C373.7 490.4 377.0 490.5 379.5 490.5C382.0 490.5 382.7 490.5 386.0 489.5C389.3 488.5 395.3 486.3 399.5 484.5C403.7 482.7 408.9 479.7 411.0 478.5C413.1 477.3 411.8 477.7 412.0 477.2C412.2 476.8 412.3 476.3 412.0 475.8C411.7 475.2 412.4 474.9 410.0 474.0C407.6 473.1 401.5 471.9 397.5 470.5C393.5 469.1 389.9 467.5 386.0 465.8C382.1 464.0 377.0 461.4 374.2 459.8C371.5 458.1 370.0 456.6 369.2 455.8C368.5 454.9 369.2 454.9 369.8 454.8C370.2 454.6 370.5 454.4 372.2 454.8C374.0 455.1 375.7 456.0 380.2 457.0C384.8 458.0 395.7 459.6 399.8 460.5C403.8 461.4 401.9 461.8 404.5 462.2C407.1 462.7 410.5 463.2 415.5 463.2C420.5 463.3 430.3 463.2 434.5 462.8C438.7 462.2 437.6 462.1 440.5 460.2C443.4 458.4 447.8 455.2 451.8 451.8C455.7 448.3 461.9 441.9 464.2 439.5C466.6 437.1 465.5 437.8 465.8 437.2C466.0 436.7 465.9 436.6 465.8 436.2C465.6 435.9 465.7 435.8 464.8 435.2C463.8 434.7 465.2 434.4 460.2 433.0C455.3 431.6 445.2 429.7 435.0 426.8C424.8 423.8 409.6 419.2 399.2 415.5C388.9 411.8 380.6 408.2 372.8 404.8C364.9 401.2 358.1 397.9 352.0 394.5C345.9 391.1 341.4 388.2 336.0 384.5C330.6 380.8 324.8 376.5 319.8 372.2C314.7 368.0 308.8 362.3 305.5 359.0C302.2 355.7 301.3 354.2 300.0 352.2C298.7 350.3 297.6 348.3 297.5 347.5C297.4 346.7 297.0 346.0 299.5 347.2C302.0 348.5 307.8 352.6 312.2 354.8C316.8 356.9 322.4 359.1 326.5 360.0C330.6 360.9 334.5 360.5 337.0 360.2C339.5 360.0 340.1 358.9 341.8 358.5C343.4 358.1 345.2 358.2 346.8 357.8C348.3 357.2 350.1 356.1 351.0 355.5C351.9 354.9 351.9 354.7 352.0 354.2C352.1 353.8 352.9 353.8 351.5 353.0C350.1 352.2 347.1 351.2 343.8 349.2C340.4 347.3 334.0 343.4 331.5 341.5C329.0 339.6 328.9 338.8 328.5 338.0C328.1 337.2 328.5 337.2 329.0 337.0C329.5 336.8 330.1 336.7 331.2 337.0C332.4 337.3 334.4 338.4 335.8 338.8C337.1 339.1 336.7 338.4 339.2 339.2C341.8 340.1 347.9 343.0 351.2 344.0C354.6 345.0 356.7 345.2 359.2 345.5C361.8 345.8 363.8 345.8 366.5 345.5C369.2 345.2 372.0 345.1 375.5 344.0C379.0 342.9 385.2 340.0 387.2 339.0C389.3 338.0 387.9 338.3 388.0 338.0C388.1 337.7 388.2 337.6 388.0 337.2C387.8 336.9 388.9 337.1 386.5 336.0C384.1 334.9 377.4 332.3 373.5 330.5C369.6 328.7 366.0 326.9 363.0 325.0C360.0 323.1 356.9 320.4 355.5 319.2C354.1 318.1 354.8 318.5 354.8 318.2C354.7 318.0 354.7 317.8 355.2 317.8C355.8 317.7 356.0 317.4 358.0 317.8C360.0 318.1 363.3 318.5 367.2 319.8C371.2 321.0 377.4 323.8 381.5 325.0C385.6 326.2 388.6 326.7 392.0 327.0C395.4 327.3 398.9 327.2 402.0 327.0C405.1 326.8 408.0 326.2 410.8 325.5C413.5 324.8 416.3 323.9 418.8 322.8C421.2 321.6 424.2 319.7 425.2 318.8C426.3 317.8 425.3 317.7 425.0 317.2C424.7 316.8 426.4 317.3 423.5 316.2C420.6 315.2 412.4 312.9 407.5 311.0C402.6 309.1 397.6 306.6 394.0 304.8C390.4 302.9 387.5 301.0 386.0 300.0C384.5 299.0 384.9 299.1 384.8 298.8C384.6 298.4 384.9 298.0 385.2 297.8C385.6 297.5 384.5 297.2 387.0 297.5C389.5 297.8 394.1 298.4 400.0 299.8C405.9 301.1 417.3 304.6 422.2 305.8C427.2 306.9 425.9 306.6 429.5 306.8C433.1 306.9 440.3 307.0 444.0 306.8C447.7 306.5 449.1 306.2 451.8 305.5C454.4 304.8 456.8 303.9 460.0 302.5C463.2 301.1 468.1 298.8 470.8 297.2C473.4 295.8 475.1 294.4 476.0 293.5C476.9 292.6 476.3 292.5 476.0 292.0C475.7 291.5 475.2 291.1 474.0 290.8C472.8 290.4 470.8 290.0 469.0 289.8C467.2 289.5 466.4 290.0 463.0 289.5C459.6 289.0 452.0 287.5 448.8 286.8C445.5 286.0 445.4 285.3 443.5 284.8C441.6 284.2 439.6 284.1 437.2 283.5C434.9 282.9 431.4 281.8 429.5 281.0C427.6 280.2 428.2 280.0 425.8 279.0C423.3 278.0 417.0 276.1 414.8 275.0C412.5 273.9 412.4 272.8 412.0 272.2C411.6 271.7 409.6 271.5 412.5 271.8C415.4 272.0 425.2 273.4 429.2 273.8C433.2 274.1 431.1 273.3 436.5 274.0C441.9 274.7 456.0 277.1 461.8 277.8C467.5 278.4 468.8 277.6 471.0 277.8C473.2 277.9 471.6 278.5 475.0 278.5C478.4 278.5 486.6 278.4 491.2 277.8C495.9 277.1 499.0 276.2 503.0 274.8C507.0 273.3 511.2 271.6 515.5 269.2C519.8 266.9 525.5 262.8 528.8 260.5C532.0 258.2 533.7 256.5 535.0 255.2C536.3 254.0 536.6 253.4 536.8 252.8C536.9 252.1 536.8 251.8 536.0 251.5C535.2 251.2 532.9 251.2 531.8 251.2C530.6 251.3 531.5 251.9 529.2 252.0C527.0 252.1 520.7 251.8 518.2 252.0C515.8 252.2 516.0 252.8 514.5 253.0C513.0 253.2 511.1 253.4 509.2 253.2C507.4 253.1 506.2 252.2 503.2 252.0C500.3 251.8 496.3 252.3 491.5 252.0C486.7 251.7 482.2 251.5 474.5 250.2C466.8 249.0 450.4 245.5 445.0 244.2C439.6 243.0 442.7 243.4 442.0 243.0C441.3 242.6 441.1 242.3 441.0 242.0C440.9 241.7 441.0 241.2 441.5 241.0C442.0 240.8 443.3 240.7 444.2 240.8C445.2 240.8 442.5 241.4 447.0 241.5C451.5 241.6 466.6 241.5 471.5 241.2C476.4 241.0 471.0 240.4 476.5 240.2C482.0 240.1 499.4 240.4 504.8 240.2C510.1 240.1 506.5 239.7 508.5 239.5C510.5 239.3 512.7 239.7 517.0 239.2C521.3 238.8 528.8 238.0 534.5 236.8C540.2 235.5 546.9 233.0 551.0 231.5C555.1 230.0 555.8 229.4 559.0 227.5C562.2 225.6 566.7 222.8 570.2 220.0C573.8 217.2 577.0 214.5 580.2 211.0C583.5 207.5 588.2 201.5 590.0 199.0C591.8 196.5 591.1 196.8 591.2 196.0C591.4 195.2 591.2 194.8 590.8 194.5C590.3 194.2 592.7 193.2 588.5 194.2C584.3 195.3 570.9 199.5 565.5 200.8C560.1 202.0 558.7 201.5 556.2 202.0C553.8 202.5 553.8 203.3 550.8 203.8C547.7 204.2 541.5 204.2 537.8 204.8C534.0 205.2 532.0 206.4 528.2 206.8C524.5 207.1 518.8 206.6 515.5 206.8C512.2 206.9 513.9 207.4 508.5 207.5C503.1 207.6 488.2 207.7 483.0 207.5C477.8 207.3 478.8 206.7 477.0 206.5C475.2 206.3 473.4 206.7 472.2 206.5C471.1 206.3 470.0 205.8 470.0 205.5C470.0 205.2 470.8 204.7 472.2 204.5C473.7 204.3 474.1 204.8 478.5 204.2C482.9 203.7 494.1 201.8 498.5 201.0C502.9 200.2 497.9 200.5 504.8 199.2C511.6 198.0 531.1 194.9 539.5 193.2C547.9 191.6 550.0 190.8 555.2 189.2C560.5 187.7 566.7 185.8 571.2 184.0C575.8 182.2 578.6 181.0 582.8 178.8C586.9 176.5 592.1 173.5 596.0 170.8C599.9 168.0 603.5 164.8 606.2 162.2C609.0 159.7 610.8 157.8 612.8 155.5C614.7 153.2 616.0 151.5 618.0 148.5C620.0 145.5 623.4 139.8 624.8 137.2C626.1 134.8 626.1 134.4 626.2 133.5C626.4 132.6 626.1 132.0 625.5 131.8C624.9 131.5 625.0 131.2 622.5 132.2C620.0 133.3 617.2 135.2 610.2 138.0C603.2 140.8 586.2 147.0 580.5 149.0C574.8 151.0 579.1 148.9 576.2 149.8C573.4 150.6 569.0 152.5 563.5 154.0C558.0 155.5 550.7 157.5 543.0 159.0C535.3 160.5 522.3 162.7 517.5 163.2C512.7 163.8 514.5 162.7 514.2 162.2C514.0 161.8 514.5 161.2 515.8 160.8C517.0 160.3 520.1 160.0 521.5 159.5C522.9 159.0 522.8 158.5 524.2 158.0C525.7 157.5 526.3 157.9 530.2 156.5C534.2 155.1 542.6 151.6 547.8 149.8C552.9 147.9 554.5 148.1 561.2 145.5C568.0 142.9 581.8 137.4 588.5 134.2C595.2 131.1 598.1 129.0 601.8 126.8C605.4 124.5 607.5 122.9 610.5 120.5C613.5 118.1 617.1 114.9 619.8 112.2C622.4 109.6 623.9 108.0 626.2 104.5C628.6 101.0 632.1 94.9 634.0 91.2C635.9 87.6 636.6 86.1 637.8 82.8C638.9 79.4 640.4 73.9 641.0 71.0C641.6 68.1 641.5 66.4 641.5 65.2C641.5 64.1 641.0 64.5 640.8 64.2C640.5 64.0 640.2 63.9 639.8 64.0C639.3 64.1 641.8 62.0 638.0 64.8C634.2 67.5 623.3 75.9 616.8 80.2C610.2 84.6 604.4 87.5 598.5 90.8C592.6 94.0 587.0 96.8 581.2 99.5C575.5 102.2 568.2 105.4 563.8 107.2C559.3 109.1 556.6 109.9 554.5 110.5C552.4 111.1 552.0 111.0 551.2 111.0C550.5 111.0 550.2 110.9 550.2 110.5C550.3 110.1 548.4 110.5 551.8 108.5C555.1 106.5 566.5 101.0 570.5 98.8C574.5 96.5 574.0 95.9 576.0 94.8C578.0 93.6 579.6 93.5 582.5 91.8C585.4 90.0 589.6 87.4 593.2 84.5C596.9 81.6 600.8 78.4 604.5 74.5C608.2 70.6 612.1 65.8 615.2 61.0C618.4 56.2 621.0 51.2 623.2 45.5C625.5 39.8 627.8 31.9 629.0 27.0C630.2 22.1 630.5 20.2 630.8 16.0C631.0 11.8 630.8 4.5 630.8 2.0C630.7 -0.5 630.5 1.1 630.2 0.8ZM355.8 70.0C355.5 69.4 355.0 69.3 354.5 69.2C354.0 69.2 354.3 68.6 352.8 69.5C351.2 70.4 348.1 73.0 345.0 74.8C341.9 76.5 342.0 76.7 334.2 80.2C326.5 83.8 304.9 93.4 298.2 96.2C291.6 99.1 295.5 96.8 294.2 97.2C293.0 97.8 293.6 98.0 290.8 99.2C287.9 100.5 280.6 103.4 277.0 104.8C273.4 106.1 271.2 106.8 269.2 107.2C267.3 107.7 266.0 107.3 265.2 107.2C264.5 107.2 264.9 107.0 265.0 106.8C265.1 106.5 265.5 106.0 266.0 105.8C266.5 105.5 267.5 105.5 268.2 105.0C269.0 104.5 268.9 104.0 270.5 103.0C272.1 102.0 275.0 100.7 277.8 98.8C280.5 96.8 284.6 93.7 287.2 91.5C289.9 89.3 291.8 87.5 293.8 85.5C295.7 83.5 297.0 82.3 299.0 79.5C301.0 76.7 303.7 72.5 305.5 68.8C307.3 65.0 308.8 60.3 309.8 57.2C310.7 54.2 311.0 52.2 311.2 50.5C311.5 48.8 311.5 48.1 311.2 47.2C311.0 46.4 310.4 45.8 310.0 45.5C309.6 45.2 310.8 44.4 308.8 45.5C306.8 46.6 306.3 47.9 298.0 52.2C289.7 56.6 269.1 66.7 258.8 71.8C248.4 76.8 245.2 78.3 235.8 82.5C226.3 86.7 208.4 94.1 202.0 97.0C195.6 99.9 205.5 96.1 197.2 99.8C189.0 103.4 160.3 115.5 152.2 119.0C144.2 122.5 151.2 120.0 149.0 121.0C146.8 122.0 141.0 124.3 139.0 125.2C137.0 126.2 138.7 126.0 137.0 126.8C135.3 127.5 134.0 127.5 128.8 130.0C123.5 132.5 111.1 138.7 105.8 141.5C100.4 144.3 99.5 145.0 96.8 146.8C94.0 148.5 91.3 150.5 89.0 152.2C86.7 154.0 85.0 155.5 83.0 157.5C81.0 159.5 78.7 161.8 77.2 164.0C75.8 166.2 74.8 168.9 74.2 170.5C73.7 172.1 73.8 172.3 73.8 173.8C73.7 175.2 73.7 177.6 74.0 179.2C74.3 180.9 74.7 182.0 75.5 183.5C76.3 185.0 77.8 187.0 79.0 188.5C80.2 190.0 80.8 190.7 83.0 192.5C85.2 194.3 89.3 196.8 92.2 199.5C95.2 202.2 98.8 206.5 100.8 208.8C102.7 211.0 102.5 210.6 104.0 213.2C105.5 215.9 108.6 221.7 110.0 224.8C111.4 227.8 111.7 229.2 112.2 231.8C112.8 234.3 113.2 237.0 113.2 240.2C113.3 243.5 112.9 248.2 112.5 251.0C112.1 253.8 111.0 255.6 110.8 257.0C110.5 258.4 110.8 259.0 111.2 259.5C111.7 260.0 109.9 261.2 113.5 260.2C117.1 259.3 129.0 255.1 133.0 254.0C137.0 252.9 135.5 254.0 137.8 253.5C140.0 253.0 143.0 251.8 146.5 251.2C150.0 250.7 156.1 250.6 158.8 250.2C161.4 249.9 157.3 249.4 162.5 249.2C167.7 249.1 184.7 249.1 190.0 249.2C195.3 249.4 190.5 249.8 194.2 250.2C198.0 250.7 208.6 251.7 212.2 251.8C215.9 251.8 214.4 251.4 216.0 250.5C217.6 249.6 218.5 249.3 221.8 246.5C225.0 243.7 232.7 236.6 235.5 233.8C238.3 230.9 237.9 230.3 238.5 229.2C239.1 228.2 239.2 228.0 239.0 227.5C238.8 227.0 239.3 226.3 237.5 226.0C235.7 225.7 231.0 226.0 228.0 225.5C225.0 225.0 220.8 223.6 219.2 223.0C217.7 222.4 218.4 222.3 218.5 222.0C218.6 221.7 217.2 221.6 220.0 221.2C222.8 220.9 231.6 220.6 235.5 220.0C239.4 219.4 240.7 219.0 243.5 217.8C246.3 216.5 249.3 214.8 252.2 212.5C255.2 210.2 259.3 205.6 261.0 203.8C262.7 201.9 262.1 201.9 262.2 201.2C262.4 200.6 262.4 200.1 262.0 199.8C261.6 199.4 263.8 199.1 260.0 199.0C256.2 198.9 244.0 199.1 239.5 199.0C235.0 198.9 234.3 198.5 233.0 198.2C231.7 198.0 231.5 197.6 231.5 197.2C231.5 196.9 231.2 196.7 232.8 196.2C234.2 195.8 237.0 195.0 240.5 194.5C244.0 194.0 249.8 194.0 253.5 193.5C257.2 193.0 259.2 192.7 262.8 191.8C266.3 190.8 271.7 189.0 274.8 187.8C277.8 186.5 279.1 185.7 281.2 184.2C283.4 182.8 285.0 181.6 287.5 179.2C290.0 176.9 294.5 172.3 296.2 170.2C298.0 168.2 298.1 167.7 298.0 167.0C297.9 166.3 299.8 165.7 295.8 166.0C291.8 166.3 278.4 168.5 274.0 169.0C269.6 169.5 271.4 168.6 269.5 168.8C267.6 168.9 264.7 169.7 262.8 169.8C260.8 169.8 258.8 169.2 257.8 169.0C256.8 168.8 256.8 168.5 256.8 168.2C256.7 168.0 256.2 167.8 257.5 167.2C258.8 166.7 260.2 165.9 264.8 165.0C269.2 164.1 279.5 162.7 284.5 161.8C289.5 160.8 292.4 159.9 294.8 159.2C297.1 158.6 297.0 158.2 298.8 157.8C300.5 157.3 302.9 157.1 305.0 156.5C307.1 155.9 309.6 155.0 311.2 154.2C312.9 153.5 313.5 152.8 314.8 152.2C316.0 151.8 316.9 151.9 318.5 151.2C320.1 150.6 321.7 149.9 324.2 148.2C326.8 146.6 331.1 143.9 334.0 141.5C336.9 139.1 339.4 136.5 341.8 134.0C344.1 131.5 346.1 129.1 348.0 126.2C349.9 123.4 352.3 119.0 353.2 117.0C354.2 115.0 353.6 115.0 353.5 114.5C353.4 114.0 353.3 114.0 352.8 114.0C352.2 114.0 351.1 113.9 350.0 114.2C348.9 114.6 350.0 114.7 346.2 116.2C342.5 117.8 331.3 122.0 327.2 123.5C323.2 125.0 323.2 124.5 321.8 125.0C320.3 125.5 321.1 125.9 318.5 126.8C315.9 127.6 308.9 129.1 306.0 130.0C303.1 130.9 305.5 130.8 301.0 132.0C296.5 133.2 283.0 136.4 278.8 137.2C274.5 138.1 276.1 137.3 275.5 137.2C274.9 137.2 274.5 137.3 275.0 136.8C275.5 136.2 274.1 135.5 278.5 133.8C282.9 132.0 295.9 128.2 301.5 126.2C307.1 124.3 308.3 123.8 312.0 122.0C315.7 120.2 319.9 118.2 323.8 115.8C327.6 113.3 332.2 110.0 335.2 107.5C338.3 105.0 339.9 103.4 342.2 100.5C344.6 97.6 347.3 94.2 349.5 90.2C351.7 86.3 354.2 79.7 355.2 76.8C356.3 73.8 355.9 73.9 356.0 72.8C356.1 71.6 356.0 70.6 355.8 70.0Z"/></symbol>
+  <symbol id="i-seta" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-guia" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9.5 8h5M9.5 12h5"/></symbol>
+  <symbol id="i-caixa" viewBox="0 0 24 24"><path d="M3 13l3-8h12l3 8v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 13h5l1.5 3h5L16 13h5"/></symbol>
+  <symbol id="i-parc" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></symbol>
+  <symbol id="i-rel" viewBox="0 0 24 24"><path d="M4 20V5M4 20h16M9 16v-5M13.5 16V8M18 16v-3"/></symbol>
+  <symbol id="i-lupa" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+  <symbol id="i-volta" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5"/></symbol>
+  <symbol id="i-regime" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+  <symbol id="i-acordo" viewBox="0 0 24 24"><path d="M12 4v16M6 20h12M5 7h14M5 7l-2.5 6a3 3 0 0 0 5 0zM19 7l-2.5 6a3 3 0 0 0 5 0z"/></symbol>
+  <symbol id="i-tese" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h6v16H6a2 2 0 0 0-2 2zM20 5a2 2 0 0 0-2-2h-6v16h6a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-troca" viewBox="0 0 24 24"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/></symbol>
+  <symbol id="i-caneta" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+  <symbol id="i-olho" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+  <symbol id="i-pessoas" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0M16 5.2a3.2 3.2 0 0 1 0 5.8M17.5 14.5A6 6 0 0 1 21 20"/></symbol>
+  <symbol id="i-porta" viewBox="0 0 24 24"><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M10 8l-4 4 4 4M6 12h10"/></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.8-8 9-4.800-1.2-8-4.500-8-9V6z"/><path d="M8.5 12l2.5 2.500 4.500-5"/></symbol>
+  <symbol id="i-local" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+  <symbol id="i-carta" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.500 7l8.500 6 8.500-6"/></symbol>
+  <symbol id="i-fone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-predio" viewBox="0 0 24 24"><path d="M5 21V5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M3 21h18M9 7.500h3M9 11.500h3M9 15.500h3"/></symbol>
+</svg>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="K&amp;G Assessoria Tributária, início">
+      <svg class="g" aria-hidden="true"><use href="#gaviao"/></svg>
+      <span class="kg"><img class="cla" src="logo-kg-claro.png" alt="" width="900" height="189"><img class="esc" src="logo-kg.png" alt="" width="900" height="189"></span>
+      <span class="nome">Assessoria<br>Tributária</span>
+    </a>
+    <nav id="menu" aria-label="Páginas">
+      <a class="so-cel" href="#inicio" data-nav="inicio">Início</a>
+      <a href="#servicos" data-nav="servicos">Serviços</a>
+      <a href="#metodo" data-nav="metodo">Como trabalhamos</a>
+      <a href="#honorario" data-nav="honorario">Honorário</a>
+      <a href="#reforma" data-nav="reforma">Reforma</a>
+      <a href="#clientes" data-nav="clientes">Clientes</a>
+      <a href="#quem-somos" data-nav="quem-somos">Quem somos</a>
+      <a class="so-cel" href="#contato" data-nav="contato">Contato</a>
+    </nav>
+    <a class="btn" href="#contato">Pedir diagnóstico</a>
+    <button class="menu-b" id="menu-b" type="button" aria-label="Abrir o menu" aria-expanded="false" aria-controls="menu"><svg class="ico" aria-hidden="true"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ INÍCIO ============ -->
+<div class="pg" data-pg="inicio" data-t="K&amp;G Assessoria Tributária">
+  <section class="hero">
+    <video class="fundo" autoplay muted loop playsinline preload="auto" poster="img/cidade-1.jpg" aria-hidden="true"><source src="video/abertura.mp4" type="video/mp4"></video>
+    <div class="veu"></div>
+    <svg class="hero-gav" aria-hidden="true"><use href="#gaviao"/></svg>
+    <div class="wrap hero-c">
+      <p class="rot">Assessoria tributária para empresas</p>
+      <h1>Pague o tributo certo. <em>Recupere o que pagou a mais.</em></h1>
+      <p class="sub">Tributaristas com <b>mais de 20 anos de mercado</b>.</p>
+      <div class="acoes">
+        <a class="btn" href="#contato">Pedir diagnóstico <svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></a>
+        <a class="btn vaz" href="#servicos">Ver os serviços</a>
+      </div>
+    </div>
+    <ul class="fatos wrap">
+      <li><b>+20 anos</b><span>de mercado dos nossos tributaristas</span></li>
+      <li><b>5 anos</b><span>revisados para achar tributo pago a mais</span></li>
+      <li><b>30 dias</b><span>para o diagnóstico inicial</span></li>
+      <li><b>2 pessoas</b><span>conferem cada declaração</span></li>
+    </ul>
+  </section>
+
+  <section class="bloco">
+    <div class="wrap">
+      <div class="cab rv">
+        <div><p class="rot clara" style="color:var(--laranja-txt)">O que a K&amp;G faz</p><h2>Do imposto do mês <em>ao crédito recuperado.</em></h2></div>
+        <a class="btn azul" href="#servicos">Todos os serviços <svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></a>
+      </div>
+      <div class="tiles">
+        <a class="tile rv" href="#servicos"><video muted loop playsinline preload="metadata" poster="img/calculo.jpg" aria-hidden="true"><source src="video/rotina.mp4" type="video/mp4"></video><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">Todo mês</span><b>Rotina tributária</b><span class="d">Cálculo, declarações e guias no prazo.</span></span></a>
+        <a class="tile rv" href="#metodo"><img src="img/assinatura.jpg" alt="Pessoa assina um documento sobre a mesa" loading="lazy"><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">Sob pedido</span><b>Recuperação de créditos</b><span class="d">Cada crédito com dossiê e autorização escrita.</span></span></a>
+        <a class="tile rv" href="#reforma"><img src="img/congresso.jpg" alt="Congresso Nacional, em Brasília" loading="lazy"><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">2027</span><b>Reforma tributária</b><span class="d">A CBS e o IBS na rotina da empresa.</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa-cli" aria-label="Empresas atendidas pelo nosso time">
+    <div class="wrap cab">
+      <p class="t">Empresas atendidas pelo nosso time</p>
+      <a class="ver" href="#clientes">Ver clientes <svg class="ico" style="width:18px;height:18px" aria-hidden="true"><use href="#i-seta"/></svg></a>
+    </div>
+    <div class="corre"><img src="clientes/grupo-garra.png" alt="Grupo Garra"><img src="clientes/yamaha.png" alt="Yamaha"><img src="clientes/sapore.png" alt="Sapore"><img src="clientes/ideal-brazil-realty.png" alt="Ideal Brazil Realty"><img src="clientes/e-safer.png" alt="e-Safer"><img src="clientes/dexohall.png" alt="Dexohall Construtora"><img src="clientes/margy.png" alt="Margy Cosméticos"><img src="clientes/transup.png" alt="TransUp Transportes"><img src="clientes/ncseg.png" alt="NCSEG"><img src="clientes/reserva-continental.png" alt="Reserva Continental"><img src="clientes/grupo-garra.png" alt="" aria-hidden="true"><img src="clientes/yamaha.png" alt="" aria-hidden="true"><img src="clientes/sapore.png" alt="" aria-hidden="true"><img src="clientes/ideal-brazil-realty.png" alt="" aria-hidden="true"><img src="clientes/e-safer.png" alt="" aria-hidden="true"><img src="clientes/dexohall.png" alt="" aria-hidden="true"><img src="clientes/margy.png" alt="" aria-hidden="true"><img src="clientes/transup.png" alt="" aria-hidden="true"><img src="clientes/ncseg.png" alt="" aria-hidden="true"><img src="clientes/reserva-continental.png" alt="" aria-hidden="true"></div>
+  </section>
+
+  <section class="vinte">
+    <img class="fundo" src="img/janela.jpg" alt="" loading="lazy">
+    <div class="veu"></div>
+    <div class="wrap">
+      <p class="num rv" aria-hidden="true"><sup>+</sup>20</p>
+      <div class="rv">
+        <p class="rot">Experiência</p>
+        <h2 style="margin-top:14px">Mais de 20 anos de mercado.</h2>
+        <p>É o tempo de estrada dos tributaristas que cuidam da sua empresa.</p>
+        <div class="acoes"><a class="btn vaz" href="#quem-somos">Quem somos</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco">
+    <div class="wrap">
+      <div class="cab rv"><div><p class="rot" style="color:var(--laranja-txt)">Onde atuamos</p><h2>Empresa que produz, transporta, <em>constrói e atende.</em></h2></div></div>
+      <div class="tiles q4">
+        <a class="tile rv" href="#clientes"><video muted loop playsinline preload="metadata" poster="img/industria.jpg" aria-hidden="true"><source src="video/industria.mp4" type="video/mp4"></video><span class="tc"><b>Indústria</b></span></a>
+        <a class="tile rv" href="#clientes"><img src="img/estrada.jpg" alt="Caminhão em rodovia" loading="lazy"><span class="tc"><b>Transporte e logística</b></span></a>
+        <a class="tile rv" href="#clientes"><img src="img/obra.jpg" alt="Prédios em construção com guindastes" loading="lazy"><span class="tc"><b>Construção e imóveis</b></span></a>
+        <a class="tile rv" href="#clientes"><img src="img/reuniao.jpg" alt="Equipe em reunião vista de cima" loading="lazy"><span class="tc"><b>Serviços</b></span></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ SERVIÇOS ============ -->
+<div class="pg" data-pg="servicos" data-t="Serviços · K&amp;G Assessoria Tributária" hidden>
+  <section class="capa">
+    <video class="fundo" muted loop playsinline preload="metadata" poster="img/calculo.jpg" aria-hidden="true"><source src="video/rotina.mp4" type="video/mp4"></video>
+    <div class="veu"></div>
+    <div class="wrap"><p class="rot">Serviços</p><h1>A rotina do mês. <em>E os projetos.</em></h1><p class="sub">Mensalidade fixa na rotina. Preço combinado antes de cada projeto.</p></div>
+  </section>
+  <section class="bloco">
+    <div class="wrap">
+      <div class="duo">
+        <figure class="foto rv"><img src="img/calculo.jpg" alt="Calculadora e relatórios com gráficos sobre a mesa" loading="lazy"><span class="tag">Todo mês</span></figure>
+        <div class="rv">
+          <p class="rot" style="color:var(--laranja-txt)">Mensalidade fixa</p>
+          <h2>Rotina tributária</h2>
+          <p class="lead">Feita com os números fechados pela contabilidade da empresa.</p>
+          <ul class="chips">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-calc"/></svg>Cálculo dos tributos</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg>Declarações antes do prazo</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-guia"/></svg>Guias de pagamento</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-caixa"/></svg>Caixas postais do Fisco</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-parc"/></svg>Parcelamentos e compensações</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-rel"/></svg>Relatório mensal</li>
+          </ul>
+        </div>
+      </div>
+      <div class="duo inv">
+        <figure class="foto rv"><img src="img/diretoria.jpg" alt="Diretoria reunida em mesa de conferência" loading="lazy"><span class="tag">Sob pedido</span></figure>
+        <div class="rv">
+          <p class="rot" style="color:var(--laranja-txt)">Escopo e preço por escrito</p>
+          <h2>Projetos</h2>
+          <p class="lead">Cada projeto começa com pedido escrito da empresa.</p>
+          <ul class="chips">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-lupa"/></svg>Revisão dos últimos 5 anos</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-volta"/></svg>Recuperação de créditos</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-regime"/></svg>Revisão do regime tributário</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-acordo"/></svg>Parcelamento e transação</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-tese"/></svg>Estudo técnico de teses</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-troca"/></svg>CBS e IBS, a partir de 2027</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bloco nao">
+    <div class="wrap">
+      <div class="cab rv"><div><p class="rot">Limites</p><h2>O que a K&amp;G não faz.</h2></div></div>
+      <ul>
+        <li class="rv"><span class="x"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></span>Não é sociedade de advogados</li>
+        <li class="rv"><span class="x"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></span>Não faz a contabilidade</li>
+        <li class="rv"><span class="x"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></span>Não compra nem vende crédito</li>
+      </ul>
+    </div>
+  </section>
+</div>
+
+<!-- ============ COMO TRABALHAMOS ============ -->
+<div class="pg" data-pg="metodo" data-t="Como trabalhamos · K&amp;G Assessoria Tributária" hidden>
+  <section class="capa">
+    <img class="fundo" src="img/reuniao.jpg" alt="">
+    <div class="veu"></div>
+    <div class="wrap"><p class="rot">Como trabalhamos</p><h1>O caminho de um crédito, <em>em cinco passos.</em></h1><p class="sub">Em cada passo a empresa recebe um documento.</p></div>
+  </section>
+  <section class="bloco">
+    <div class="wrap">
+      <ol class="passos">
+        <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-lupa"/></svg></span><h3>Diagnóstico</h3><p>O ponto de partida, datado e assinado.</p><span class="prazo">Até 30 dias</span></li>
+        <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg></span><h3>Dossiê técnico</h3><p>Origem, valor, regra e grau de risco.</p><span class="prazo">Um por crédito</span></li>
+        <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-caneta"/></svg></span><h3>Autorização</h3><p>A empresa decide se usa, quando e quanto.</p><span class="prazo">Sempre por escrito</span></li>
+        <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-volta"/></svg></span><h3>Uso do crédito</h3><p>Compensação, restituição ou ressarcimento.</p><span class="prazo">Com protocolo</span></li>
+        <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-olho"/></svg></span><h3>Acompanhamento</h3><p>Relatório mensal de cada crédito.</p><span class="prazo">Até a homologação</span></li>
+      </ol>
+    </div>
+  </section>
+  <section class="frase">
+    <img class="fundo" src="img/assinatura.jpg" alt="" loading="lazy">
+    <div class="veu"></div>
+    <div class="wrap"><blockquote class="rv">Sem a sua autorização escrita, <em>nada é transmitido.</em></blockquote></div>
+  </section>
+  <section class="bloco cinza">
+    <div class="wrap">
+      <div class="cab rv"><div><p class="rot" style="color:var(--laranja-txt)">No contrato</p><h2>Três garantias <em>por escrito.</em></h2></div></div>
+      <div class="tres">
+        <div class="cartao rv"><span class="bola"><svg class="ico" aria-hidden="true"><use href="#i-pessoas"/></svg></span><h3>Duas pessoas em cada declaração</h3><p>Uma segunda pessoa confere antes do envio.</p></div>
+        <div class="cartao rv"><span class="bola"><svg class="ico" aria-hidden="true"><use href="#i-escudo"/></svg></span><h3>Devolução se o Fisco recusar</h3><p>Honorário devolvido, corrigido pelo IPCA, em até 30 dias.</p></div>
+        <div class="cartao rv"><span class="bola"><svg class="ico" aria-hidden="true"><use href="#i-porta"/></svg></span><h3>Saída sem multa</h3><p>Aviso escrito de 30 dias. Arquivos entregues em até 10 dias.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ HONORÁRIO ============ -->
+<div class="pg" data-pg="honorario" data-t="Honorário · K&amp;G Assessoria Tributária" hidden>
+  <section class="capa">
+    <img class="fundo" src="img/aperto.jpg" alt="">
+    <div class="veu"></div>
+    <div class="wrap"><p class="rot">Honorário</p><h1>A K&amp;G ganha quando <em>o crédito é aceito.</em></h1></div>
+  </section>
+  <section class="bloco">
+    <div class="wrap">
+      <div class="quatro">
+        <div class="preco rv"><span>Rotina</span><b>Mensalidade fixa</b></div>
+        <div class="preco rv"><span>Recuperação</span><b>Percentual sobre o crédito usado</b></div>
+        <div class="preco rv"><span>Crédito recusado</span><b>Honorário devolvido</b></div>
+        <div class="preco rv"><span>Crédito não usado</span><b>Sem honorário e sem multa</b></div>
+      </div>
+    </div>
+  </section>
+  <section class="bloco cinza" style="padding-top:clamp(56px,7vw,90px)">
+    <div class="wrap calc">
+      <div class="rv">
+        <p class="rot" style="color:var(--laranja-txt)">Faça a conta</p>
+        <h2 style="margin-top:14px">Só a parte azul <em>gera honorário.</em></h2>
+        <p class="lead" style="margin-top:16px">Mova os controles e veja a base do honorário mudar.</p>
+        <p class="fonte" style="color:var(--cinza)">A devolução não alcança o crédito que a empresa usar contra a recomendação escrita do dossiê.</p>
+      </div>
+      <div class="painel rv">
+        <label class="ctrl">Quanto a empresa decidiu usar <output id="hon-uso-o" for="hon-uso">60%</output><input type="range" id="hon-uso" min="0" max="100" step="5" value="60"></label>
+        <label class="ctrl">Quanto o Fisco recusou em definitivo <output id="hon-rec-o" for="hon-rec">0%</output><input type="range" id="hon-rec" min="0" max="100" step="5" value="0"></label>
+        <div class="barra" id="hon-barra" role="img" aria-label=""><i id="b-ace"></i><i id="b-rec"></i><i id="b-nao"></i></div>
+        <ul class="leg">
+          <li><b id="l-ace">60%</b>Usado e aceito: base do honorário</li>
+          <li><b id="l-rec">0%</b>Usado e recusado: honorário devolvido</li>
+          <li><b id="l-nao">40%</b>Não usado: sem honorário</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ REFORMA ============ -->
+<div class="pg" data-pg="reforma" data-t="Reforma tributária · K&amp;G Assessoria Tributária" hidden>
+  <section class="capa">
+    <img class="fundo" src="img/congresso.jpg" alt="">
+    <div class="veu"></div>
+    <div class="wrap"><p class="rot">Reforma tributária</p><h1>Em 2027, <em>entra a CBS.</em></h1><p class="sub">A troca vai até 2033. Escolha o ano e veja o que muda.</p></div>
+  </section>
+  <section class="bloco reforma">
+    <img class="fundo" src="img/cidade-3.jpg" alt="" loading="lazy">
+    <div class="veu"></div>
+    <div class="wrap">
+      <div class="anos" id="anos" role="tablist" aria-label="Ano da reforma">
+        <button type="button" role="tab" data-i="0" aria-selected="false"><b>2026</b><span>Ano de teste</span></button>
+        <button type="button" role="tab" data-i="1" aria-selected="true"><b>2027</b><span>Entra a CBS</span></button>
+        <button type="button" role="tab" data-i="2" aria-selected="false"><b>2028</b><span>IBS mínimo</span></button>
+        <button type="button" role="tab" data-i="3" aria-selected="false"><b>2029–32</b><span>Transição</span></button>
+        <button type="button" role="tab" data-i="4" aria-selected="false"><b>2033</b><span>Modelo novo</span></button>
+      </div>
+      <div class="ano" aria-live="polite">
+        <div><p class="rot">O que muda</p><h3 id="ano-t" style="margin-top:12px">Entra a CBS</h3><p id="ano-d"></p></div>
+        <div class="kg-faz"><p class="rot" style="color:var(--laranja-txt)">O que a K&amp;G faz</p><p id="ano-k"></p></div>
+      </div>
+      <p class="fonte">Fontes: Emenda Constitucional nº 132/2023 e Lei Complementar nº 214/2025. A alíquota de referência da CBS é fixada por resolução do Senado Federal.</p>
+    </div>
+  </section>
+</div>
+
+<!-- ============ CLIENTES ============ -->
+<div class="pg" data-pg="clientes" data-t="Clientes · K&amp;G Assessoria Tributária" hidden>
+  <section class="capa">
+    <video class="fundo" muted loop playsinline preload="metadata" poster="img/porto.jpg" aria-hidden="true"><source src="video/porto.mp4" type="video/mp4"></video>
+    <div class="veu"></div>
+    <div class="wrap"><p class="rot">Clientes</p><h1>Quem já confia <em>no nosso time.</em></h1></div>
+  </section>
+  <section class="bloco escura">
+    <div class="wrap">
+      <div class="cab rv"><div><p class="rot">Portfólio</p><h2>Empresas atendidas <em>pelo nosso time.</em></h2></div></div>
+      <ul class="mural"><li class="rv"><img src="clientes/grupo-garra.png" alt="Grupo Garra" loading="lazy"></li><li class="rv"><img src="clientes/yamaha.png" alt="Yamaha" loading="lazy"></li><li class="rv"><img src="clientes/sapore.png" alt="Sapore" loading="lazy"></li><li class="rv"><img src="clientes/ideal-brazil-realty.png" alt="Ideal Brazil Realty" loading="lazy"></li><li class="rv"><img src="clientes/e-safer.png" alt="e-Safer" loading="lazy"></li><li class="rv"><img src="clientes/dexohall.png" alt="Dexohall Construtora" loading="lazy"></li><li class="rv"><img src="clientes/margy.png" alt="Margy Cosméticos" loading="lazy"></li><li class="rv"><img src="clientes/transup.png" alt="TransUp Transportes" loading="lazy"></li><li class="rv"><img src="clientes/ncseg.png" alt="NCSEG" loading="lazy"></li><li class="rv"><img src="clientes/reserva-continental.png" alt="Reserva Continental" loading="lazy"></li></ul>
+    </div>
+  </section>
+  <section class="bloco">
+    <div class="wrap">
+      <div class="cab rv"><div><p class="rot" style="color:var(--laranja-txt)">Setores</p><h2>Do chão de fábrica <em>à sala da diretoria.</em></h2></div></div>
+      <div class="tiles q4">
+        <div class="tile rv"><img src="img/robo.jpg" alt="Robô em linha de produção" loading="lazy"><span class="tc"><b>Indústria</b></span></div>
+        <div class="tile rv"><img src="img/estrada.jpg" alt="Caminhão em rodovia" loading="lazy"><span class="tc"><b>Transporte e logística</b></span></div>
+        <div class="tile rv"><img src="img/obra.jpg" alt="Prédios em construção com guindastes" loading="lazy"><span class="tc"><b>Construção e imóveis</b></span></div>
+        <div class="tile rv"><img src="img/diretoria.jpg" alt="Diretoria reunida em mesa de conferência" loading="lazy"><span class="tc"><b>Serviços</b></span></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ QUEM SOMOS ============ -->
+<div class="pg" data-pg="quem-somos" data-t="Quem somos · K&amp;G Assessoria Tributária" hidden>
+  <section class="capa">
+    <img class="fundo" src="img/janela.jpg" alt="">
+    <div class="veu"></div>
+    <div class="wrap"><p class="rot">Quem somos</p><h1>Mais de 20 anos <em>de mercado.</em></h1><p class="sub">Tributaristas que assinam o que recomendam.</p></div>
+  </section>
+  <section class="bloco">
+    <div class="wrap">
+      <div class="cab rv"><div><p class="rot" style="color:var(--laranja-txt)">Sócios</p><h2>Quem assina <em>tem nome e rosto.</em></h2></div></div>
+      <div class="socios">
+        <figure class="socio rv"><img src="img/socio-tiago.jpg" alt="Tiago, sócio da K&amp;G" loading="lazy"><figcaption><b>Tiago</b><span>Sócio</span></figcaption></figure>
+        <figure class="socio rv"><img src="img/socio-james.jpg" alt="James, sócio da K&amp;G" loading="lazy"><figcaption><b>James</b><span>Sócio</span></figcaption></figure>
+        <figure class="socio rv"><img src="img/socio-yago.jpg" alt="Yago, sócio da K&amp;G" loading="lazy"><figcaption><b>Yago</b><span>Sócio</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+  <section class="bloco cinza">
+    <div class="wrap duo">
+      <figure class="foto rv"><img src="img/sala.jpg" alt="Sala de reunião do escritório" loading="lazy"><span class="tag">Alphaville</span></figure>
+      <div class="rv">
+        <p class="rot" style="color:var(--laranja-txt)">Onde estamos</p>
+        <h2 style="margin-top:14px">No centro comercial <em>de Alphaville.</em></h2>
+        <p class="lead" style="margin-top:16px">Praça das Margaridas, 60/68, Barueri/SP.</p>
+        <div class="acoes"><a class="btn azul" href="#contato">Falar com a K&amp;G <svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></a></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ CONTATO ============ -->
+<div class="pg" data-pg="contato" data-t="Contato · K&amp;G Assessoria Tributária" hidden>
+  <section class="capa">
+    <video class="fundo" muted loop playsinline preload="metadata" poster="img/aperto.jpg" aria-hidden="true"><source src="video/aperto.mp4" type="video/mp4"></video>
+    <div class="veu"></div>
+    <div class="wrap"><p class="rot">Contato</p><h1>Peça o diagnóstico <em>da sua empresa.</em></h1></div>
+  </section>
+  <section class="bloco cinza">
+    <div class="wrap contato">
+      <div class="rv">
+        <h2>Fale com a K&amp;G.</h2>
+        <dl class="dados">
+          <div><svg class="ico" aria-hidden="true"><use href="#i-predio"/></svg><span><dt>Empresa</dt><dd>K &amp; G Assessoria Tributária Ltda.<br>CNPJ 68.536.032/0001-40</dd></span></div>
+          <div><svg class="ico" aria-hidden="true"><use href="#i-local"/></svg><span><dt>Endereço</dt><dd>Praça das Margaridas, 60/68, Centro Comercial Alphaville, Barueri/SP, CEP 06453-039</dd></span></div>
+          <div><svg class="ico" aria-hidden="true"><use href="#i-carta"/></svg><span><dt>E-mail</dt><dd>A definir</dd></span></div>
+          <div><svg class="ico" aria-hidden="true"><use href="#i-fone"/></svg><span><dt>Telefone</dt><dd>A definir</dd></span></div>
+        </dl>
+      </div>
+      <form class="pedido rv" id="pedido" novalidate>
+        <label>Seu nome<input type="text" id="f-nome" name="nome" autocomplete="name" required></label>
+        <label>Empresa<input type="text" id="f-empresa" name="empresa" autocomplete="organization" required></label>
+        <label>E-mail<input type="email" id="f-email" name="email" autocomplete="email" required></label>
+        <label>Telefone<input type="tel" id="f-fone" name="fone" autocomplete="tel"></label>
+        <label class="tudo">Regime tributário
+          <select id="f-regime" name="regime">
+            <option value="">Não sei informar</option>
+            <option>Lucro real</option>
+            <option>Lucro presumido</option>
+            <option>Simples Nacional</option>
+          </select>
+        </label>
+        <label class="tudo">O que a empresa precisa<textarea id="f-msg" name="msg" placeholder="Rotina mensal, revisão dos últimos anos, parcelamento, reforma tributária…"></textarea></label>
+        <button class="btn azul tudo" type="submit" style="justify-self:start">Montar pedido de diagnóstico</button>
+        <p class="aviso tudo">Os dados servem só para responder a este pedido, conforme a Lei Geral de Proteção de Dados.</p>
+        <div class="retorno" id="retorno" hidden>
+          <strong id="retorno-t">Pedido montado.</strong>
+          <pre id="retorno-txt"></pre>
+          <button class="btn azul" type="button" id="retorno-copiar">Copiar mensagem</button>
+          <p class="aviso" style="margin-top:10px">Formulário em demonstração. O envio será ligado ao e-mail da K&amp;G na publicação do site.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<section class="chama">
+  <img class="fundo" src="img/cidade-2.jpg" alt="" loading="lazy">
+  <div class="veu"></div>
+  <div class="wrap">
+    <h2>Peça o diagnóstico <em>da sua empresa.</em></h2>
+    <a class="btn" href="#contato">Pedir diagnóstico <svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></a>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div>
+      <div class="selo"><svg class="g" aria-hidden="true"><use href="#gaviao"/></svg><img src="logo-kg-claro.png" alt="K&amp;G Assessoria Tributária" width="900" height="189"></div>
+    </div>
+    <div>
+      <h3>Páginas</h3>
+      <ul>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#metodo">Como trabalhamos</a></li>
+        <li><a href="#honorario">Honorário</a></li>
+        <li><a href="#reforma">Reforma tributária</a></li>
+        <li><a href="#clientes">Clientes</a></li>
+        <li><a href="#quem-somos">Quem somos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Empresa</h3>
+      <ul>
+        <li>K &amp; G Assessoria Tributária Ltda.</li>
+        <li>CNPJ 68.536.032/0001-40</li>
+        <li>Praça das Margaridas, 60/68, Alphaville, Barueri/SP</li>
+      </ul>
+    </div>
+    <p class="fim">A K&amp;G não é sociedade de advogados e não presta serviços de contabilidade. Vídeos e imagens: Mixkit e acervo próprio. © 2026 K &amp; G Assessoria Tributária Ltda.<br>Versão para revisão dos sócios: e-mail, telefone e domínio ainda não definidos.</p>
+  </div>
+</footer>
+
+<script>
+// Páginas: uma de cada vez, pelo endereço depois do #
+(function(){
+  var PG=['inicio','servicos','metodo','honorario','reforma','clientes','quem-somos','contato'];
+  var topo=document.getElementById('topo'),mb=document.getElementById('menu-b');
+  var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'}):null;
+  function toca(v,on){try{if(on){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()}catch(e){}}
+  function fecha(){topo.classList.remove('aberta');mb.setAttribute('aria-expanded','false')}
+  function ir(){
+    var h=(location.hash||'').slice(1);if(PG.indexOf(h)<0)h='inicio';
+    document.querySelectorAll('.pg').forEach(function(p){
+      var on=p.dataset.pg===h;p.hidden=!on;
+      p.querySelectorAll('video').forEach(function(v){toca(v,on)});
+      if(on){document.title=p.dataset.t;p.querySelectorAll('.rv').forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';if(io)io.observe(el);else el.classList.add('in')})}
+    });
+    document.querySelectorAll('.chama .rv,.rodape .rv').forEach(function(el){el.classList.add('in')});
+    document.querySelectorAll('[data-nav]').forEach(function(a){if(a.dataset.nav===h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+    document.body.dataset.pg=h;fecha();window.scrollTo(0,0);rola();
+  }
+  function rola(){topo.classList.toggle('solida',(window.scrollY||document.documentElement.scrollTop)>40)}
+  mb.addEventListener('click',function(){var a=topo.classList.toggle('aberta');mb.setAttribute('aria-expanded',a?'true':'false')});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
+  window.addEventListener('scroll',rola,{passive:true});
+  window.addEventListener('hashchange',ir);
+  ir();
+})();
+
+// Base do honorário
+(function(){
+  var uso=document.getElementById('hon-uso'),rec=document.getElementById('hon-rec');
+  function pinta(){
+    var u=+uso.value,r=Math.min(+rec.value,u);
+    if(+rec.value!==r)rec.value=r;
+    var a=u-r,n=100-u;
+    document.getElementById('hon-uso-o').textContent=u+'%';
+    document.getElementById('hon-rec-o').textContent=r+'%';
+    document.getElementById('b-ace').style.width=a+'%';
+    document.getElementById('b-rec').style.width=r+'%';
+    document.getElementById('b-nao').style.width=n+'%';
+    document.getElementById('l-ace').textContent=a+'%';
+    document.getElementById('l-rec').textContent=r+'%';
+    document.getElementById('l-nao').textContent=n+'%';
+    document.getElementById('hon-barra').setAttribute('aria-label','Usado e aceito '+a+'%, usado e recusado '+r+'%, não usado '+n+'%');
+  }
+  uso.addEventListener('input',pinta);rec.addEventListener('input',pinta);pinta();
+})();
+
+// Reforma, ano a ano
+(function(){
+  var A=[
+    {t:'Ano de teste',d:'As notas fiscais já destacam a CBS e o IBS, com alíquotas de teste de 0,9% e 0,1%. O PIS e a Cofins valem até 31 de dezembro de 2026.',k:'Confere o cadastro fiscal das notas e fecha o saldo credor de PIS e Cofins de dezembro, que servirá de base para a troca.'},
+    {t:'Entra a CBS',d:'O PIS e a Cofins deixam de existir e a CBS passa a ser cobrada. O IBS começa com alíquota de 0,1%. O Fisco calcula a apuração com as notas emitidas, e a empresa confere no prazo.',k:'Apura a CBS e o IBS todo mês, confere a apuração assistida no prazo e controla o saldo credor de PIS e Cofins.'},
+    {t:'Último ano do IBS mínimo',d:'O IBS segue com alíquota de 0,1%. O ICMS e o ISS continuam inteiros. É o último ano antes de a carga começar a migrar.',k:'Revisa o regime tributário da empresa antes do início da transição do ICMS e do ISS.'},
+    {t:'Transição do ICMS e do ISS',d:'O ICMS e o ISS caem um décimo por ano: 90% em 2029, 80% em 2030, 70% em 2031 e 60% em 2032. O IBS sobe na mesma medida.',k:'Calcula os tributos nos dois modelos, mês a mês, e entrega as declarações de cada um.'},
+    {t:'Modelo novo completo',d:'O ICMS e o ISS deixam de existir. Ficam a CBS, o IBS e o Imposto Seletivo.',k:'Mantém a rotina mensal já no modelo novo e acompanha os créditos que restarem do modelo antigo.'}
+  ];
+  var bs=document.querySelectorAll('#anos button');
+  function mostra(i){
+    bs.forEach(function(b,k){b.setAttribute('aria-selected',k===i?'true':'false')});
+    document.getElementById('ano-t').textContent=A[i].t;
+    document.getElementById('ano-d').textContent=A[i].d;
+    document.getElementById('ano-k').textContent=A[i].k;
+  }
+  bs.forEach(function(b){b.addEventListener('click',function(){mostra(+b.dataset.i)})});
+  mostra(1);
+})();
+
+// Pedido de diagnóstico (sem envio: monta a mensagem)
+(function(){
+  var f=document.getElementById('pedido'),ret=document.getElementById('retorno'),txt=document.getElementById('retorno-txt'),tit=document.getElementById('retorno-t');
+  function v(id){return document.getElementById(id).value.trim()}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!v('f-nome')||!v('f-empresa')||!/^\S+@\S+\.\S+$/.test(v('f-email'))){
+      tit.textContent='Faltam o nome, a empresa ou um e-mail válido.';txt.textContent='';ret.hidden=false;return;
+    }
+    tit.textContent='Pedido montado.';
+    txt.textContent='Pedido de diagnóstico\nNome: '+v('f-nome')+'\nEmpresa: '+v('f-empresa')+'\nE-mail: '+v('f-email')+(v('f-fone')?'\nTelefone: '+v('f-fone'):'')+'\nRegime: '+(v('f-regime')||'não informado')+(v('f-msg')?'\nNecessidade: '+v('f-msg'):'');
+    ret.hidden=false;
+  });
+  document.getElementById('retorno-copiar').addEventListener('click',function(){
+    var b=this;
+    try{navigator.clipboard.writeText(txt.textContent).then(function(){b.textContent='Mensagem copiada'},function(){b.textContent='Selecione o texto e copie'})}
+    catch(e){b.textContent='Selecione o texto e copie'}
+  });
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
