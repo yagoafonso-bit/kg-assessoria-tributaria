@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Site K&amp;G Assessoria Tributária</title>
-<meta name="claude:search" content="Rascunho do site da K&amp;G Assessoria Tributária, em várias páginas: início com vídeo de cidade ao entardecer, serviços, como trabalhamos, honorário, reforma tributária, clientes, quem somos e contato. A pessoa navega pelo menu, mexe na calculadora do honorário, troca o ano da reforma e monta um pedido de diagnóstico. Visual empresarial em azul-marinho e laranja, com gavião na marca, fotos grandes e pouco texto. Site institucional de assessoria tributária.">
+<meta name="claude:search" content="Rascunho do site da K&amp;G Assessoria Tributária, em várias páginas: início com vídeo de gavião em voo sobre a cidade, serviços, como trabalhamos, honorário, reforma tributária, clientes, quem somos e contato. A pessoa navega pelo menu, mexe na calculadora do honorário, troca o ano da reforma e monta um pedido de diagnóstico. Visual empresarial em azul-marinho e laranja, com gavião na marca, fotos grandes e pouco texto. Site institucional de assessoria tributária.">
+<link rel="icon" href="gaviao.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -94,7 +95,17 @@ h3{font:800 21px/1.2 var(--f);letter-spacing:-.015em;color:var(--azul)}
 .hero h1{margin-top:22px;max-width:13ch}
 .hero .sub{margin-top:26px;font:500 clamp(18px,1.7vw,23px)/1.4 var(--f);color:#E4E7F7;max-width:30ch}
 .hero .sub b{color:#fff;font-weight:800}
-.hero-gav{position:absolute;z-index:1;right:3%;top:15%;width:min(42vw,600px);aspect-ratio:642/527;color:#fff;opacity:.94;filter:drop-shadow(0 18px 40px rgba(0,0,0,.45))}
+.hero .fundo{object-position:30% 50%}
+.hero h1{font-size:clamp(40px,5.4vw,80px)}
+.capa .fundo.dir{object-position:78% 50%}
+.hero .veu{background:linear-gradient(90deg,rgba(6,9,32,.72) 0%,rgba(6,9,32,.38) 45%,rgba(6,9,32,0) 72%),linear-gradient(180deg,rgba(6,9,32,.45) 0%,rgba(6,9,32,0) 22%,rgba(6,9,32,0) 62%,rgba(6,9,32,.92) 100%)}
+.capa.alta{min-height:min(86vh,800px)}
+.capa.alta .veu{background:linear-gradient(90deg,rgba(6,9,32,.78) 0%,rgba(6,9,32,.35) 50%,rgba(6,9,32,0) 80%),linear-gradient(180deg,rgba(6,9,32,.5) 0%,rgba(6,9,32,0) 25%,rgba(6,9,32,0) 60%,rgba(6,9,32,.7) 100%)}
+.frase.olhar .fundo{object-position:78% 50%}
+.frase.olhar .veu{background:linear-gradient(90deg,rgba(6,9,32,.8) 0%,rgba(6,9,32,.4) 48%,rgba(6,9,32,0) 80%)}
+.vinte .fundo{object-position:80% 50%}
+.fundo.lento{animation:lento 24s ease-out both}
+@keyframes lento{from{transform:scale(1.12)}to{transform:none}}
 .fatos{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.22)}
 .fatos li{padding:26px 26px 34px 0}
 .fatos li+li{padding-left:26px;border-left:1px solid rgba(255,255,255,.22)}
@@ -140,7 +151,7 @@ h3{font:800 21px/1.2 var(--f);letter-spacing:-.015em;color:var(--azul)}
 .vinte .num sup{font-size:.34em;vertical-align:top;position:relative;top:.12em;margin-right:.04em}
 .vinte h2{color:#fff;max-width:13ch}
 .vinte p{margin-top:18px;color:#D5D9EE;max-width:36ch;font-size:19px}
-.vinte .veu{background:linear-gradient(90deg,rgba(6,9,32,.93),rgba(6,9,32,.6))}
+.vinte .veu{background:linear-gradient(90deg,rgba(6,9,32,.9) 0%,rgba(6,9,32,.62) 50%,rgba(6,9,32,.08) 100%)}
 
 /* serviços */
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
@@ -283,22 +294,28 @@ body[data-pg=contato] .chama{display:none}
   .corre{animation:none;flex-wrap:wrap;justify-content:center;width:min(1240px,100% - 48px);margin-inline:auto;gap:36px 56px}
   .corre [aria-hidden]{display:none}
   .tile img,.socio img{transition:none}
+  .fundo.lento{animation:none}
 }
 
 @media (max-width:1100px){
-  .topo nav{position:fixed;inset:0;background:var(--noite);color:#fff;flex-direction:column;justify-content:center;align-items:flex-start;padding:24px 32px;gap:6px;transform:translateY(-102%);transition:transform .3s;z-index:-1}
+  .topo nav{position:fixed;inset:0;background:var(--noite);color:#fff;flex-direction:column;justify-content:center;align-items:flex-start;padding:24px 32px;gap:6px;transform:translateY(-102%);transition:transform .3s,visibility .3s;z-index:-1}
   .topo nav a{font-size:26px;font-weight:800;padding:12px 6px;letter-spacing:-.02em}
   .topo.solida nav a[aria-current]{background:transparent;color:var(--laranja)}
   .topo nav a[aria-current]{background:transparent;color:var(--laranja)}
   .topo nav .so-cel{display:block}
   .topo.aberta nav{transform:none}
-  .topo.aberta{color:#fff;background:transparent;box-shadow:none}
+  .topo.aberta{color:#fff;background:transparent;box-shadow:none;backdrop-filter:none}
+  .topo:not(.aberta) nav{visibility:hidden}
   .topo.aberta .kg .cla{opacity:1}.topo.aberta .kg .esc{opacity:0}
   .menu-b{display:inline-flex}
   .topo .btn{display:none}
 }
 @media (max-width:900px){
-  .hero-gav{width:62vw;top:92px;right:-8%;opacity:.3}
+.capa.alta .veu{background:linear-gradient(180deg,rgba(6,9,32,.45) 0%,rgba(6,9,32,.05) 22%,rgba(6,9,32,.72) 58%,rgba(6,9,32,.96) 100%)}
+  .hero .fundo{height:440px;object-position:83% 50%}
+  .hero .veu{background:linear-gradient(180deg,rgba(6,9,32,.45) 0,rgba(6,9,32,0) 90px,rgba(6,9,32,0) 250px,#060920 440px)}
+  .hero-c{padding-top:330px}
+  .frase.olhar .veu,.vinte .veu{background:rgba(6,9,32,.62)}
   .fatos{grid-template-columns:1fr 1fr}
   .fatos li:nth-child(3){padding-left:0;border-left:0}
   .fatos li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}
@@ -390,9 +407,8 @@ body[data-pg=contato] .chama{display:none}
 <!-- ============ INÍCIO ============ -->
 <div class="pg" data-pg="inicio" data-t="K&amp;G Assessoria Tributária">
   <section class="hero">
-    <video class="fundo" autoplay muted loop playsinline preload="auto" poster="img/cidade-1.jpg" aria-hidden="true"><source src="video/abertura.mp4" type="video/mp4"></video>
+    <video class="fundo" autoplay muted loop playsinline preload="auto" poster="img/gaviao-voo.jpg" aria-hidden="true"><source src="video/gaviao-voo.mp4" type="video/mp4"></video>
     <div class="veu"></div>
-    <svg class="hero-gav" aria-hidden="true"><use href="#gaviao"/></svg>
     <div class="wrap hero-c">
       <p class="rot">Assessoria tributária para empresas</p>
       <h1>Pague o tributo certo. <em>Recupere o que pagou a mais.</em></h1>
@@ -418,7 +434,7 @@ body[data-pg=contato] .chama{display:none}
       </div>
       <div class="tiles">
         <a class="tile rv" href="#servicos"><video muted loop playsinline preload="metadata" poster="img/calculo.jpg" aria-hidden="true"><source src="video/rotina.mp4" type="video/mp4"></video><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">Todo mês</span><b>Rotina tributária</b><span class="d">Cálculo, declarações e guias no prazo.</span></span></a>
-        <a class="tile rv" href="#metodo"><img src="img/assinatura.jpg" alt="Pessoa assina um documento sobre a mesa" loading="lazy"><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">Sob pedido</span><b>Recuperação de créditos</b><span class="d">Cada crédito com dossiê e autorização escrita.</span></span></a>
+        <a class="tile rv" href="#metodo"><img src="img/garras.jpg" alt="Garras de gavião seguram um maço de papéis" loading="lazy" style="object-position:72% 50%"><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">Sob pedido</span><b>Recuperação de créditos</b><span class="d">Cada crédito com dossiê e autorização escrita.</span></span></a>
         <a class="tile rv" href="#reforma"><img src="img/congresso.jpg" alt="Congresso Nacional, em Brasília" loading="lazy"><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">2027</span><b>Reforma tributária</b><span class="d">A CBS e o IBS na rotina da empresa.</span></span></a>
       </div>
     </div>
@@ -433,7 +449,7 @@ body[data-pg=contato] .chama{display:none}
   </section>
 
   <section class="vinte">
-    <img class="fundo" src="img/janela.jpg" alt="" loading="lazy">
+    <img class="fundo" src="img/olho.jpg" alt="" loading="lazy">
     <div class="veu"></div>
     <div class="wrap">
       <p class="num rv" aria-hidden="true"><sup>+</sup>20</p>
@@ -502,6 +518,11 @@ body[data-pg=contato] .chama{display:none}
       </div>
     </div>
   </section>
+  <section class="frase olhar">
+    <img class="fundo" src="img/olho.jpg" alt="" loading="lazy">
+    <div class="veu"></div>
+    <div class="wrap"><blockquote class="rv">Cinco anos de imposto, <em>revistos de perto.</em></blockquote></div>
+  </section>
   <section class="bloco nao">
     <div class="wrap">
       <div class="cab rv"><div><p class="rot">Limites</p><h2>O que a K&amp;G não faz.</h2></div></div>
@@ -532,8 +553,8 @@ body[data-pg=contato] .chama{display:none}
       </ol>
     </div>
   </section>
-  <section class="frase">
-    <img class="fundo" src="img/assinatura.jpg" alt="" loading="lazy">
+  <section class="frase olhar">
+    <img class="fundo" src="img/garras.jpg" alt="" loading="lazy">
     <div class="veu"></div>
     <div class="wrap"><blockquote class="rv">Sem a sua autorização escrita, <em>nada é transmitido.</em></blockquote></div>
   </section>
@@ -618,7 +639,7 @@ body[data-pg=contato] .chama{display:none}
 <!-- ============ CLIENTES ============ -->
 <div class="pg" data-pg="clientes" data-t="Clientes · K&amp;G Assessoria Tributária" hidden>
   <section class="capa">
-    <video class="fundo" muted loop playsinline preload="metadata" poster="img/porto.jpg" aria-hidden="true"><source src="video/porto.mp4" type="video/mp4"></video>
+    <img class="fundo lento" src="img/galpoes.jpg" alt="">
     <div class="veu"></div>
     <div class="wrap"><p class="rot">Clientes</p><h1>Quem já confia <em>no nosso time.</em></h1></div>
   </section>
@@ -643,8 +664,8 @@ body[data-pg=contato] .chama{display:none}
 
 <!-- ============ QUEM SOMOS ============ -->
 <div class="pg" data-pg="quem-somos" data-t="Quem somos · K&amp;G Assessoria Tributária" hidden>
-  <section class="capa">
-    <img class="fundo" src="img/janela.jpg" alt="">
+  <section class="capa alta">
+    <video class="fundo dir" muted playsinline preload="metadata" poster="img/gaviao-vigia.jpg" aria-hidden="true"><source src="video/gaviao-vigia.mp4" type="video/mp4"></video>
     <div class="veu"></div>
     <div class="wrap"><p class="rot">Quem somos</p><h1>Mais de 20 anos <em>de mercado.</em></h1><p class="sub">Tributaristas que assinam o que recomendam.</p></div>
   </section>
@@ -719,7 +740,7 @@ body[data-pg=contato] .chama{display:none}
 </main>
 
 <section class="chama">
-  <img class="fundo" src="img/cidade-2.jpg" alt="" loading="lazy">
+  <img class="fundo" src="img/penas.jpg" alt="" loading="lazy">
   <div class="veu"></div>
   <div class="wrap">
     <h2>Peça o diagnóstico <em>da sua empresa.</em></h2>
@@ -752,7 +773,7 @@ body[data-pg=contato] .chama{display:none}
         <li>Praça das Margaridas, 60/68, Alphaville, Barueri/SP</li>
       </ul>
     </div>
-    <p class="fim">A K&amp;G não é sociedade de advogados e não presta serviços de contabilidade. Vídeos e imagens: Mixkit e acervo próprio. © 2026 K &amp; G Assessoria Tributária Ltda.<br>Versão para revisão dos sócios: e-mail, telefone e domínio ainda não definidos.</p>
+    <p class="fim">A K&amp;G não é sociedade de advogados e não presta serviços de contabilidade. Vídeos e imagens: Mixkit, acervo próprio e cenas criadas com inteligência artificial (gavião). © 2026 K &amp; G Assessoria Tributária Ltda.<br>Versão para revisão dos sócios: e-mail, telefone e domínio ainda não definidos.</p>
   </div>
 </footer>
 
