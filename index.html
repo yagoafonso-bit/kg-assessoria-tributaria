@@ -100,6 +100,16 @@ h3{font:800 21px/1.2 var(--f);letter-spacing:-.015em;color:var(--azul)}
 .capa .fundo.dir{object-position:78% 50%}
 .capa.alta{min-height:min(86vh,800px)}
 .capa.alta .veu{background:linear-gradient(90deg,rgba(6,9,32,.78) 0%,rgba(6,9,32,.35) 50%,rgba(6,9,32,0) 80%),linear-gradient(180deg,rgba(6,9,32,.5) 0%,rgba(6,9,32,0) 25%,rgba(6,9,32,0) 60%,rgba(6,9,32,.7) 100%)}
+.cenao{position:relative;min-height:min(84vh,780px);display:flex;align-items:center;color:#fff;background:var(--breu);overflow:hidden;isolation:isolate}
+.cenao .wrap{position:relative;z-index:2;padding-block:clamp(72px,9vw,120px)}
+.cenao h2{font-size:clamp(40px,5.6vw,80px);line-height:1;max-width:11ch;color:inherit}
+.cenao p{margin-top:20px;font:500 clamp(17px,1.6vw,21px)/1.45 var(--f);max-width:30ch;color:#E4E7F7}
+.cenao .fundo{object-position:78% 50%}
+.cenao .veu{background:linear-gradient(90deg,rgba(6,9,32,.84) 0%,rgba(6,9,32,.42) 48%,rgba(6,9,32,0) 78%)}
+.cenao.claro{background:#E4E5EA;color:var(--azul)}
+.cenao.claro h2 em{color:var(--laranja-txt)}
+.cenao.claro p{color:var(--texto)}
+.cenao.claro .veu{background:linear-gradient(90deg,rgba(228,229,234,.85) 0%,rgba(228,229,234,.4) 42%,rgba(228,229,234,0) 62%)}
 .frase.olhar .fundo{object-position:78% 50%}
 .frase.olhar .veu{background:linear-gradient(90deg,rgba(6,9,32,.8) 0%,rgba(6,9,32,.4) 48%,rgba(6,9,32,0) 80%)}
 .vinte .fundo{object-position:80% 50%}
@@ -314,6 +324,11 @@ body[data-pg=contato] .chama{display:none}
 .capa.alta .veu{background:linear-gradient(180deg,rgba(6,9,32,.45) 0%,rgba(6,9,32,.05) 22%,rgba(6,9,32,.72) 58%,rgba(6,9,32,.96) 100%)}
   .hero-gav{width:62vw;top:92px;right:-8%;opacity:.3}
   .frase.olhar .veu,.vinte .veu{background:rgba(6,9,32,.62)}
+  .cenao{min-height:640px;align-items:flex-end}
+  .cenao .wrap{padding-block:340px 48px}
+  .cenao .fundo{height:62%}
+  .cenao .veu{background:linear-gradient(180deg,rgba(6,9,32,.1) 0%,rgba(6,9,32,.1) 34%,#060920 64%)}
+  .cenao.claro .veu{background:linear-gradient(180deg,rgba(228,229,234,0) 0%,rgba(228,229,234,0) 36%,#E4E5EA 65%)}
   .fatos{grid-template-columns:1fr 1fr}
   .fatos li:nth-child(3){padding-left:0;border-left:0}
   .fatos li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}
@@ -439,6 +454,12 @@ body[data-pg=contato] .chama{display:none}
     </div>
   </section>
 
+  <section class="cenao claro">
+    <img class="fundo" src="img/escultura.jpg" alt="Escultura de gavião em placas de aço" loading="lazy">
+    <div class="veu"></div>
+    <div class="wrap"><div class="rv"><h2>Precisão em cada <em>tributo.</em></h2><p>Duas pessoas conferem cada declaração antes da entrega.</p><div class="acoes"><a class="btn azul" href="#metodo">Como trabalhamos</a></div></div></div>
+  </section>
+
   <section class="faixa-cli" aria-label="Empresas atendidas pelo nosso time">
     <div class="wrap cab">
       <p class="t">Empresas atendidas pelo nosso time</p>
@@ -471,6 +492,11 @@ body[data-pg=contato] .chama{display:none}
         <a class="tile rv" href="#clientes"><img src="img/reuniao.jpg" alt="Equipe em reunião vista de cima" loading="lazy"><span class="tc"><b>Serviços</b></span></a>
       </div>
     </div>
+  </section>
+  <section class="cenao">
+    <img class="fundo" src="img/galpoes.jpg" alt="Vista aérea de galpões e rodovia ao amanhecer" loading="lazy">
+    <div class="veu"></div>
+    <div class="wrap"><div class="rv"><h2>Quem vê do alto <em>decide melhor.</em></h2><p>Para a diretoria que quer enxergar o imposto inteiro antes de decidir.</p><div class="acoes"><a class="btn vaz" href="#clientes">Ver clientes</a></div></div></div>
   </section>
 </div>
 
@@ -517,10 +543,10 @@ body[data-pg=contato] .chama{display:none}
       </div>
     </div>
   </section>
-  <section class="frase olhar">
-    <img class="fundo" src="img/olho.jpg" alt="" loading="lazy">
+  <section class="cenao">
+    <img class="fundo" src="img/olho.jpg" alt="Olho de gavião com a cidade refletida" loading="lazy">
     <div class="veu"></div>
-    <div class="wrap"><blockquote class="rv">Cinco anos de imposto, <em>revistos de perto.</em></blockquote></div>
+    <div class="wrap"><div class="rv"><h2>Seu imposto, <em>visto de perto.</em></h2><p>Revisamos cinco anos de tributos da sua empresa.</p><div class="acoes"><a class="btn" href="#contato">Pedir diagnóstico</a></div></div></div>
   </section>
   <section class="bloco nao">
     <div class="wrap">
