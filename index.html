@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Site K&amp;G Assessoria Tributária</title>
-<meta name="claude:search" content="Rascunho do site da K&amp;G Assessoria Tributária, em várias páginas: início com vídeo de cidade ao entardecer, serviços, como trabalhamos, honorário, reforma tributária, clientes, quem somos e contato. A pessoa navega pelo menu, mexe na calculadora do honorário, troca o ano da reforma e monta um pedido de diagnóstico. Visual empresarial em azul-marinho e laranja, com gavião na marca, fotos grandes e pouco texto. Site institucional de assessoria tributária.">
+<meta name="claude:search" content="Rascunho do site da K&amp;G Assessoria Tributária, em várias páginas: início com vídeo de cidade ao entardecer, serviços, como trabalhamos, reforma tributária, quem somos e contato. A pessoa navega pelo menu, troca o ano da reforma e monta um pedido de diagnóstico. Visual empresarial em azul-marinho e laranja, com gavião na marca, fotos grandes e pouco texto. Site institucional de assessoria tributária.">
 <link rel="icon" href="gaviao.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -115,7 +115,7 @@ h3{font:800 21px/1.2 var(--f);letter-spacing:-.015em;color:var(--azul)}
 .vinte .fundo{object-position:80% 50%}
 .fundo.lento{animation:lento 24s ease-out both}
 @keyframes lento{from{transform:scale(1.12)}to{transform:none}}
-.fatos{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.22)}
+.fatos{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.22)}
 .fatos li{padding:26px 26px 34px 0}
 .fatos li+li{padding-left:26px;border-left:1px solid rgba(255,255,255,.22)}
 .fatos b{display:block;font:800 clamp(30px,3.4vw,46px)/1 var(--f);letter-spacing:-.03em;color:var(--laranja)}
@@ -150,6 +150,7 @@ h3{font:800 21px/1.2 var(--f);letter-spacing:-.015em;color:var(--azul)}
 .faixa-cli a.ver{font:700 14px/1 var(--f);color:var(--laranja);text-decoration:none;display:inline-flex;gap:8px;align-items:center}
 .corre{display:flex;gap:72px;width:max-content;align-items:center;animation:corre 46s linear infinite}
 .corre img{height:46px;width:auto;opacity:.9;flex:none}
+.corre img[src*="plano-company"]{height:84px}
 .corre:hover{animation-play-state:paused}
 @keyframes corre{to{transform:translateX(-50%)}}
 
@@ -174,20 +175,13 @@ h3{font:800 21px/1.2 var(--f);letter-spacing:-.015em;color:var(--azul)}
 .chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
 .chips li{display:flex;align-items:center;gap:12px;padding:14px 16px;border:1px solid var(--linha);border-radius:12px;font:600 15px/1.25 var(--f);color:var(--azul);background:#fff}
 .chips .ico{color:var(--laranja-txt)}
-.nao{background:var(--noite);color:#fff}
-.nao h2{color:#fff}
-.nao ul{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.nao li{display:flex;gap:16px;align-items:center;padding:26px;border:1px solid rgba(255,255,255,.16);border-radius:var(--r);font:700 18px/1.25 var(--f)}
-.nao .x{width:44px;height:44px;border-radius:50%;background:rgba(224,144,46,.16);color:var(--laranja);display:flex;align-items:center;justify-content:center;flex:none}
 
 /* método */
 .passos{display:grid;grid-template-columns:repeat(5,1fr);gap:0;counter-reset:p;position:relative}
-.passos::before{content:"";position:absolute;left:0;right:0;top:35px;height:2px;background:var(--linha)}
 .passos li{position:relative;padding-right:22px;counter-increment:p}
-.passos .b{width:72px;height:72px;border-radius:50%;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center;position:relative;box-shadow:0 0 0 8px #fff}
-.cinza .passos .b{box-shadow:0 0 0 8px var(--fundo)}
+.passos .b{width:72px;height:72px;border-radius:50%;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center}
 .passos .b .ico{width:30px;height:30px}
-.passos li::after{content:"0" counter(p);position:absolute;right:22px;top:6px;font:800 54px/1 var(--f);letter-spacing:-.04em;color:rgba(28,35,102,.09)}
+.passos li::after{content:counter(p);position:absolute;left:90px;top:12px;font:800 48px/1 var(--f);letter-spacing:-.04em;color:var(--laranja)}
 .passos h3{margin-top:26px}
 .passos p{margin-top:8px;font-size:15.5px;line-height:1.45;color:var(--cinza)}
 .passos .prazo{display:inline-block;margin-top:14px;font:700 12px/1 var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--laranja-txt);background:#FBF1E2;padding:8px 11px;border-radius:999px}
@@ -195,36 +189,6 @@ h3{font:800 21px/1.2 var(--f);letter-spacing:-.015em;color:var(--azul)}
 .frase .wrap{position:relative;z-index:2;padding-block:clamp(80px,11vw,150px)}
 .frase blockquote{margin:0;font:800 clamp(28px,4vw,56px)/1.08 var(--f);letter-spacing:-.03em;max-width:19ch}
 .frase blockquote em{font-style:normal;color:var(--laranja)}
-.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.cartao{padding:30px;border-radius:var(--r);background:#fff;border:1px solid var(--linha)}
-.cartao .bola{width:58px;height:58px;border-radius:16px;background:var(--azul);color:#fff;display:flex;align-items:center;justify-content:center}
-.cartao .bola .ico{width:28px;height:28px}
-.cartao h3{margin-top:22px}
-.cartao p{margin-top:8px;font-size:15.5px;line-height:1.45;color:var(--cinza)}
-
-/* honorário */
-.quatro{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.preco{padding:28px;border-radius:var(--r);background:var(--azul);color:#fff;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}
-.preco:nth-child(2){background:var(--laranja);color:var(--noite)}
-.preco:nth-child(3){background:var(--noite)}
-.preco:nth-child(4){background:var(--fundo);color:var(--azul);border:1px solid var(--linha)}
-.preco span{font:700 12px/1.3 var(--f);letter-spacing:.18em;text-transform:uppercase;opacity:.85}
-.preco b{display:block;font:800 clamp(24px,2.3vw,32px)/1.08 var(--f);letter-spacing:-.025em}
-.calc{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,72px);align-items:center}
-.calc .painel{background:#fff;border:1px solid var(--linha);border-radius:var(--r);padding:clamp(24px,3vw,40px);box-shadow:0 24px 60px -30px rgba(11,16,51,.35)}
-.ctrl{display:block;font:700 15px/1.3 var(--f);color:var(--azul)}
-.ctrl+.ctrl{margin-top:22px}
-.ctrl output{float:right;color:var(--laranja-txt);font-weight:800}
-.ctrl input{display:block;width:100%;margin-top:12px;accent-color:var(--azul)}
-.barra{display:flex;height:64px;border-radius:12px;overflow:hidden;margin-top:30px;background:var(--fundo)}
-.barra i{display:block;transition:width .25s}
-#b-ace{background:var(--azul)}#b-rec{background:var(--laranja)}#b-nao{background:#C9CDE2}
-.leg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
-.leg li{font-size:13.5px;line-height:1.35;color:var(--cinza)}
-.leg b{display:block;font:800 26px/1 var(--f);color:var(--azul);letter-spacing:-.02em;margin-bottom:6px}
-.leg li::before{content:"";display:block;width:26px;height:6px;border-radius:3px;margin-bottom:10px;background:var(--azul)}
-.leg li:nth-child(2)::before{background:var(--laranja)}
-.leg li:nth-child(3)::before{background:#C9CDE2}
 
 /* reforma */
 .reforma{position:relative;color:#fff;background:var(--breu);overflow:hidden;isolation:isolate}
@@ -246,12 +210,6 @@ h3{font:800 21px/1.2 var(--f);letter-spacing:-.015em;color:var(--azul)}
 .fonte{font-size:13px;line-height:1.5;color:#AEB4D6;margin-top:22px;max-width:90ch}
 .clara .fonte{color:var(--cinza)}
 
-/* clientes */
-.mural{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.mural li{display:flex;align-items:center;justify-content:center;aspect-ratio:16/10;border-radius:var(--r);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);padding:22px;transition:background .2s,transform .2s}
-.mural li:hover{background:rgba(255,255,255,.13);transform:translateY(-3px)}
-.mural img{max-height:58px;max-width:100%;width:auto;height:auto}
-.mural img[src*="nova-dessol"]{max-height:82px}
 .escura{background:var(--noite);color:#fff}
 .escura h2{color:#fff}
 .escura .lead{color:#C3C8E4}
@@ -296,6 +254,32 @@ body[data-pg=contato] .chama{display:none}
 .rodape a:hover{color:#fff}
 .rodape .fim{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;font-size:13px;line-height:1.55}
 
+.rodape .fim{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+.leg-l{display:flex;gap:22px}
+.leg-l button,.cook p button{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.leg-l button:hover{color:#fff}
+.cook{position:fixed;z-index:60;left:24px;right:24px;bottom:24px;max-width:980px;margin-inline:auto;display:flex;align-items:center;gap:20px 36px;background:var(--noite);color:#D5D9EE;border:1px solid rgba(255,255,255,.18);border-radius:var(--r);padding:20px 24px;box-shadow:0 24px 60px -16px rgba(0,0,0,.6);font-size:14.5px;line-height:1.5}
+.cook b{color:#fff;display:block}
+.cook>div{display:flex;gap:10px;flex:none}
+.cook .btn{padding:14px 22px;font-size:14px}
+.priv{width:min(720px,calc(100% - 32px));max-height:min(80vh,760px);border:0;border-radius:var(--r);padding:clamp(26px,4vw,46px);color:var(--texto);font-size:15.5px}
+.priv::backdrop{background:rgba(6,9,32,.7)}
+.priv h2{font-size:clamp(26px,3vw,36px);padding-right:50px}
+.priv h3{font-size:17px;margin-top:22px}
+.priv p{margin-top:8px}
+.priv-x{position:absolute;right:20px;top:20px;width:44px;height:44px;border-radius:50%;border:0;background:var(--fundo);color:var(--azul);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.nota{margin-top:16px;font-size:14px;line-height:1.5;color:var(--cinza)}
+.capa.clara{background:#E4E5EA;color:var(--azul);min-height:min(80vh,720px);align-items:center}
+.capa.clara .fundo{object-position:78% 60%}
+.capa.clara .veu{background:linear-gradient(90deg,rgba(228,229,234,.9) 0%,rgba(228,229,234,.5) 42%,rgba(228,229,234,0) 62%)}
+.capa.clara h1{max-width:11ch;color:var(--azul)}
+.capa.clara h1 em,.capa.clara .rot{color:var(--laranja-txt)}
+.capa.clara p.sub{color:var(--texto);max-width:32ch}
+body[data-pg=servicos] .topo:not(.solida):not(.aberta){color:var(--azul);background:rgba(255,255,255,.94);backdrop-filter:blur(8px)}
+body[data-pg=servicos] .topo:not(.solida):not(.aberta) .cla{opacity:0}
+body[data-pg=servicos] .topo:not(.solida):not(.aberta) .esc{opacity:1}
+body[data-pg=servicos] .topo:not(.solida):not(.aberta) nav a[aria-current]{background:var(--azul);color:#fff}
+
 /* entrada suave */
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
@@ -324,14 +308,19 @@ body[data-pg=contato] .chama{display:none}
 .capa.alta .veu{background:linear-gradient(180deg,rgba(6,9,32,.45) 0%,rgba(6,9,32,.05) 22%,rgba(6,9,32,.72) 58%,rgba(6,9,32,.96) 100%)}
   .hero-gav{width:62vw;top:92px;right:-8%;opacity:.3}
   .frase.olhar .veu,.vinte .veu{background:rgba(6,9,32,.62)}
+  .capa.clara{min-height:680px;align-items:flex-end}
+  .capa.clara .wrap{padding-block:360px 44px}
+  .capa.clara .fundo{height:62%}
+  .capa.clara .veu{background:linear-gradient(180deg,rgba(228,229,234,0) 0%,rgba(228,229,234,0) 36%,#E4E5EA 62%)}
+  body[data-pg=servicos] .topo.aberta nav a[aria-current],body[data-pg=servicos] .topo:not(.solida):not(.aberta) nav a[aria-current]{background:transparent;color:var(--laranja)}
+  .cook{left:12px;right:12px;bottom:12px;flex-direction:column;align-items:stretch;padding:18px}
+  .cook .btn{flex:1;justify-content:center}
   .cenao{min-height:640px;align-items:flex-end}
   .cenao .wrap{padding-block:340px 48px}
   .cenao .fundo{height:62%}
   .cenao .veu{background:linear-gradient(180deg,rgba(6,9,32,.1) 0%,rgba(6,9,32,.1) 34%,#060920 64%)}
   .cenao.claro .veu{background:linear-gradient(180deg,rgba(228,229,234,0) 0%,rgba(228,229,234,0) 36%,#E4E5EA 65%)}
-  .fatos{grid-template-columns:1fr 1fr}
-  .fatos li:nth-child(3){padding-left:0;border-left:0}
-  .fatos li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.22)}
+  .fatos li{padding:20px 10px 26px 0}.fatos li+li{padding-left:14px}.fatos b{font-size:25px}.fatos span{font-size:13px}
   .tiles,.tiles.q4{grid-template-columns:1fr 1fr}
   .tile,.tiles.q4 .tile{min-height:300px}
   .tiles>.tile:first-child:nth-last-child(3){grid-column:1/-1}
@@ -341,11 +330,11 @@ body[data-pg=contato] .chama{display:none}
   .socios{grid-template-columns:1fr 1fr}
   .quatro{grid-template-columns:1fr 1fr}
   .passos{grid-template-columns:1fr;gap:34px}
-  .passos::before{left:35px;right:auto;top:0;bottom:0;width:2px;height:auto}
   .passos li{padding:0 0 0 96px;min-height:72px}
   .passos .b{position:absolute;left:0;top:0}
   .passos h3{margin-top:4px}
-  .passos li::after{display:none}
+  .passos li::after{left:auto;right:0;top:0;font-size:34px}
+  .passos h3{padding-right:34px}
   .anos{grid-template-columns:repeat(5,minmax(132px,1fr));overflow-x:auto;padding-bottom:6px}
   .mural{grid-template-columns:repeat(2,1fr)}
   .vinte .wrap{grid-template-columns:1fr}
@@ -360,6 +349,7 @@ body[data-pg=contato] .chama{display:none}
   .pedido .tudo{grid-column:auto}
   .leg{grid-template-columns:1fr}
   .corre img{height:36px}
+  .corre img[src*="plano-company"]{height:66px}
   .corre{gap:48px}
 }
 </style>
@@ -401,12 +391,10 @@ body[data-pg=contato] .chama{display:none}
       <span class="nome">Assessoria<br>Tributária</span>
     </a>
     <nav id="menu" aria-label="Páginas">
-      <a class="so-cel" href="#inicio" data-nav="inicio">Início</a>
+      <a href="#inicio" data-nav="inicio">Home</a>
       <a href="#servicos" data-nav="servicos">Serviços</a>
       <a href="#metodo" data-nav="metodo">Como trabalhamos</a>
-      <a href="#honorario" data-nav="honorario">Honorário</a>
       <a href="#reforma" data-nav="reforma">Reforma</a>
-      <a href="#clientes" data-nav="clientes">Clientes</a>
       <a href="#quem-somos" data-nav="quem-somos">Quem somos</a>
       <a class="so-cel" href="#contato" data-nav="contato">Contato</a>
     </nav>
@@ -436,7 +424,6 @@ body[data-pg=contato] .chama{display:none}
       <li><b>+20 anos</b><span>de mercado dos nossos tributaristas</span></li>
       <li><b>5 anos</b><span>revisados para achar tributo pago a mais</span></li>
       <li><b>30 dias</b><span>para o diagnóstico inicial</span></li>
-      <li><b>2 pessoas</b><span>conferem cada declaração</span></li>
     </ul>
   </section>
 
@@ -448,7 +435,7 @@ body[data-pg=contato] .chama{display:none}
       </div>
       <div class="tiles">
         <a class="tile rv" href="#servicos"><video muted loop playsinline preload="metadata" poster="img/calculo.jpg" aria-hidden="true"><source src="video/rotina.mp4" type="video/mp4"></video><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">Todo mês</span><b>Rotina tributária</b><span class="d">Cálculo, declarações e guias no prazo.</span></span></a>
-        <a class="tile rv" href="#metodo"><img src="img/garras.jpg" alt="Garras de gavião seguram um maço de papéis" loading="lazy" style="object-position:72% 50%"><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">Sob pedido</span><b>Recuperação de créditos</b><span class="d">Cada crédito com dossiê e autorização escrita.</span></span></a>
+        <a class="tile rv" href="#metodo"><img src="img/garras.jpg" alt="Garras de gavião seguram um maço de papéis" loading="lazy" style="object-position:72% 50%"><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">Sob pedido</span><b>Recuperação de créditos</b><span class="d">Cada crédito com dossiê técnico.</span></span></a>
         <a class="tile rv" href="#reforma"><img src="img/congresso.jpg" alt="Congresso Nacional, em Brasília" loading="lazy"><span class="vai"><svg class="ico" aria-hidden="true"><use href="#i-seta"/></svg></span><span class="tc"><span class="n">2027</span><b>Reforma tributária</b><span class="d">A CBS e o IBS na rotina da empresa.</span></span></a>
       </div>
     </div>
@@ -457,15 +444,14 @@ body[data-pg=contato] .chama{display:none}
   <section class="cenao claro">
     <img class="fundo" src="img/escultura.jpg" alt="Escultura de gavião em placas de aço" loading="lazy">
     <div class="veu"></div>
-    <div class="wrap"><div class="rv"><h2>Precisão em cada <em>tributo.</em></h2><p>Duas pessoas conferem cada declaração antes da entrega.</p><div class="acoes"><a class="btn azul" href="#metodo">Como trabalhamos</a></div></div></div>
+    <div class="wrap"><div class="rv"><h2>Precisão em cada <em>tributo.</em></h2><p>Cada número com a origem e a regra que o sustentam.</p><div class="acoes"><a class="btn azul" href="#metodo">Como trabalhamos</a></div></div></div>
   </section>
 
   <section class="faixa-cli" aria-label="Empresas atendidas pelo nosso time">
     <div class="wrap cab">
       <p class="t">Empresas atendidas pelo nosso time</p>
-      <a class="ver" href="#clientes">Ver clientes <svg class="ico" style="width:18px;height:18px" aria-hidden="true"><use href="#i-seta"/></svg></a>
     </div>
-    <div class="corre"><img src="clientes/grupo-garra.png" alt="Grupo Garra"><img src="clientes/premier.png" alt="Premier Interlog"><img src="clientes/yamaha.png" alt="Yamaha"><img src="clientes/jampac.png" alt="Jampac Alimentos"><img src="clientes/sapore.png" alt="Sapore"><img src="clientes/ideal-brazil-realty.png" alt="Ideal Brazil Realty"><img src="clientes/dexohall.png" alt="Dexohall Construtora"><img src="clientes/margy.png" alt="Margy Cosméticos"><img src="clientes/transup.png" alt="TransUp Transportes"><img src="clientes/nova-dessol.png" alt="Nova Dessol"><img src="clientes/ncseg.png" alt="NCSEG"><img src="clientes/reserva-continental.png" alt="Reserva Continental"><img src="clientes/grupo-garra.png" alt="" aria-hidden="true"><img src="clientes/premier.png" alt="" aria-hidden="true"><img src="clientes/yamaha.png" alt="" aria-hidden="true"><img src="clientes/jampac.png" alt="" aria-hidden="true"><img src="clientes/sapore.png" alt="" aria-hidden="true"><img src="clientes/ideal-brazil-realty.png" alt="" aria-hidden="true"><img src="clientes/dexohall.png" alt="" aria-hidden="true"><img src="clientes/margy.png" alt="" aria-hidden="true"><img src="clientes/transup.png" alt="" aria-hidden="true"><img src="clientes/nova-dessol.png" alt="" aria-hidden="true"><img src="clientes/ncseg.png" alt="" aria-hidden="true"><img src="clientes/reserva-continental.png" alt="" aria-hidden="true"></div>
+    <div class="corre"><img src="clientes/grupo-garra.png" alt="Grupo Garra"><img src="clientes/plano-company.png" alt="Plano Company Serviços Integrados"><img src="clientes/premier.png" alt="Premier Interlog"><img src="clientes/yamaha.png" alt="Yamaha"><img src="clientes/jampac.png" alt="Jampac Alimentos"><img src="clientes/sapore.png" alt="Sapore"><img src="clientes/ideal-brazil-realty.png" alt="Ideal Brazil Realty"><img src="clientes/dexohall.png" alt="Dexohall Construtora"><img src="clientes/margy.png" alt="Margy Cosméticos"><img src="clientes/transup.png" alt="TransUp Transportes"><img src="clientes/nova-dessol.png" alt="Nova Dessol"><img src="clientes/ncseg.png" alt="NCSEG"><img src="clientes/reserva-continental.png" alt="Reserva Continental"><img src="clientes/grupo-garra.png" alt="" aria-hidden="true"><img src="clientes/plano-company.png" alt="" aria-hidden="true"><img src="clientes/premier.png" alt="" aria-hidden="true"><img src="clientes/yamaha.png" alt="" aria-hidden="true"><img src="clientes/jampac.png" alt="" aria-hidden="true"><img src="clientes/sapore.png" alt="" aria-hidden="true"><img src="clientes/ideal-brazil-realty.png" alt="" aria-hidden="true"><img src="clientes/dexohall.png" alt="" aria-hidden="true"><img src="clientes/margy.png" alt="" aria-hidden="true"><img src="clientes/transup.png" alt="" aria-hidden="true"><img src="clientes/nova-dessol.png" alt="" aria-hidden="true"><img src="clientes/ncseg.png" alt="" aria-hidden="true"><img src="clientes/reserva-continental.png" alt="" aria-hidden="true"></div>
   </section>
 
   <section class="vinte">
@@ -486,33 +472,32 @@ body[data-pg=contato] .chama{display:none}
     <div class="wrap">
       <div class="cab rv"><div><p class="rot" style="color:var(--laranja-txt)">Onde atuamos</p><h2>Empresa que produz, transporta, <em>constrói e atende.</em></h2></div></div>
       <div class="tiles q4">
-        <a class="tile rv" href="#clientes"><video muted loop playsinline preload="metadata" poster="img/industria.jpg" aria-hidden="true"><source src="video/industria.mp4" type="video/mp4"></video><span class="tc"><b>Indústria</b></span></a>
-        <a class="tile rv" href="#clientes"><img src="img/estrada.jpg" alt="Caminhão em rodovia" loading="lazy"><span class="tc"><b>Transporte e logística</b></span></a>
-        <a class="tile rv" href="#clientes"><img src="img/obra.jpg" alt="Prédios em construção com guindastes" loading="lazy"><span class="tc"><b>Construção e imóveis</b></span></a>
-        <a class="tile rv" href="#clientes"><img src="img/reuniao.jpg" alt="Equipe em reunião vista de cima" loading="lazy"><span class="tc"><b>Serviços</b></span></a>
+        <a class="tile rv" href="#servicos"><video muted loop playsinline preload="metadata" poster="img/industria.jpg" aria-hidden="true"><source src="video/industria.mp4" type="video/mp4"></video><span class="tc"><b>Indústria</b></span></a>
+        <a class="tile rv" href="#servicos"><img src="img/estrada.jpg" alt="Caminhão em rodovia" loading="lazy"><span class="tc"><b>Transporte e logística</b></span></a>
+        <a class="tile rv" href="#servicos"><img src="img/obra.jpg" alt="Prédios em construção com guindastes" loading="lazy"><span class="tc"><b>Construção e imóveis</b></span></a>
+        <a class="tile rv" href="#servicos"><img src="img/reuniao.jpg" alt="Equipe em reunião vista de cima" loading="lazy"><span class="tc"><b>Serviços</b></span></a>
       </div>
     </div>
   </section>
   <section class="cenao">
     <img class="fundo" src="img/galpoes.jpg" alt="Vista aérea de galpões e rodovia ao amanhecer" loading="lazy">
     <div class="veu"></div>
-    <div class="wrap"><div class="rv"><h2>Quem vê do alto <em>decide melhor.</em></h2><p>Para a diretoria que quer enxergar o imposto inteiro antes de decidir.</p><div class="acoes"><a class="btn vaz" href="#clientes">Ver clientes</a></div></div></div>
+    <div class="wrap"><div class="rv"><h2>Quem vê do alto <em>decide melhor.</em></h2><p>Para a diretoria que quer enxergar o imposto inteiro antes de decidir.</p><div class="acoes"><a class="btn vaz" href="#metodo">Como trabalhamos</a></div></div></div>
   </section>
 </div>
 
 <!-- ============ SERVIÇOS ============ -->
 <div class="pg" data-pg="servicos" data-t="Serviços · K&amp;G Assessoria Tributária" hidden>
-  <section class="capa">
-    <video class="fundo" muted loop playsinline preload="metadata" poster="img/calculo.jpg" aria-hidden="true"><source src="video/rotina.mp4" type="video/mp4"></video>
+  <section class="capa clara">
+    <img class="fundo" src="img/escultura.jpg" alt="Escultura de gavião em placas de aço">
     <div class="veu"></div>
-    <div class="wrap"><p class="rot">Serviços</p><h1>A rotina do mês. <em>E os projetos.</em></h1><p class="sub">Mensalidade fixa na rotina. Preço combinado antes de cada projeto.</p></div>
+    <div class="wrap"><p class="rot">Serviços</p><h1>Da rotina do mês <em>à defesa da empresa.</em></h1><p class="sub">Tributos, créditos, débitos e estrutura societária em um só time.</p></div>
   </section>
   <section class="bloco">
     <div class="wrap">
       <div class="duo">
         <figure class="foto rv"><img src="img/calculo.jpg" alt="Calculadora e relatórios com gráficos sobre a mesa" loading="lazy"><span class="tag">Todo mês</span></figure>
         <div class="rv">
-          <p class="rot" style="color:var(--laranja-txt)">Mensalidade fixa</p>
           <h2>Rotina tributária</h2>
           <p class="lead">Feita com os números fechados pela contabilidade da empresa.</p>
           <ul class="chips">
@@ -526,19 +511,48 @@ body[data-pg=contato] .chama{display:none}
         </div>
       </div>
       <div class="duo inv">
-        <figure class="foto rv"><img src="img/diretoria.jpg" alt="Diretoria reunida em mesa de conferência" loading="lazy"><span class="tag">Sob pedido</span></figure>
+        <figure class="foto rv"><img src="img/garras.jpg" alt="Garras de gavião seguram um maço de papéis" loading="lazy"><span class="tag">Créditos</span></figure>
         <div class="rv">
-          <p class="rot" style="color:var(--laranja-txt)">Escopo e preço por escrito</p>
-          <h2>Projetos</h2>
-          <p class="lead">Cada projeto começa com pedido escrito da empresa.</p>
+          <h2>Créditos e planejamento</h2>
+          <p class="lead">Pagar o que a lei manda. Recuperar o que passou.</p>
           <ul class="chips">
-            <li><svg class="ico" aria-hidden="true"><use href="#i-lupa"/></svg>Revisão dos últimos 5 anos</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-regime"/></svg>Planejamento tributário</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-lupa"/></svg>Auditoria tributária</li>
             <li><svg class="ico" aria-hidden="true"><use href="#i-volta"/></svg>Recuperação de créditos</li>
-            <li><svg class="ico" aria-hidden="true"><use href="#i-regime"/></svg>Revisão do regime tributário</li>
-            <li><svg class="ico" aria-hidden="true"><use href="#i-acordo"/></svg>Parcelamento e transação</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-troca"/></svg>Compra de créditos</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-rel"/></svg>Revisão dos últimos 5 anos</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-calc"/></svg>Revisão do regime tributário</li>
             <li><svg class="ico" aria-hidden="true"><use href="#i-tese"/></svg>Estudo técnico de teses</li>
-            <li><svg class="ico" aria-hidden="true"><use href="#i-troca"/></svg>CBS e IBS, a partir de 2027</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-guia"/></svg>CBS e IBS, a partir de 2027</li>
           </ul>
+        </div>
+      </div>
+      <div class="duo">
+        <figure class="foto rv"><img src="img/gaviao-voo.jpg" alt="Gavião em voo sobre a cidade à noite" loading="lazy"><span class="tag">Defesa</span></figure>
+        <div class="rv">
+          <h2>Defesas e débitos</h2>
+          <p class="lead">Para a empresa que já foi cobrada, autuada ou executada.</p>
+          <ul class="chips">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-escudo"/></svg>Defesa em execução fiscal</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg>Anulação de débitos</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-acordo"/></svg>Parcelamento e transação</li>
+          </ul>
+          <p class="nota">As defesas e ações na Justiça são conduzidas por advogados parceiros.</p>
+        </div>
+      </div>
+      <div class="duo inv">
+        <figure class="foto rv"><img src="img/diretoria.jpg" alt="Diretoria reunida em mesa de conferência" loading="lazy"><span class="tag">Empresas</span></figure>
+        <div class="rv">
+          <h2>Estrutura da empresa</h2>
+          <p class="lead">Para crescer, reorganizar ou atravessar uma crise.</p>
+          <ul class="chips">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-predio"/></svg>Estruturação de empresas</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-troca"/></svg>Reestruturação de empresas</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-acordo"/></svg>Recuperação judicial</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-caneta"/></svg>Recuperação extrajudicial</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-pessoas"/></svg>M&amp;A: compra, venda e fusão</li>
+          </ul>
+          <p class="nota">A parte judicial é conduzida por advogados parceiros.</p>
         </div>
       </div>
     </div>
@@ -548,22 +562,12 @@ body[data-pg=contato] .chama{display:none}
     <div class="veu"></div>
     <div class="wrap"><div class="rv"><h2>Seu imposto, <em>visto de perto.</em></h2><p>Revisamos cinco anos de tributos da sua empresa.</p><div class="acoes"><a class="btn" href="#contato">Pedir diagnóstico</a></div></div></div>
   </section>
-  <section class="bloco nao">
-    <div class="wrap">
-      <div class="cab rv"><div><p class="rot">Limites</p><h2>O que a K&amp;G não faz.</h2></div></div>
-      <ul>
-        <li class="rv"><span class="x"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></span>Não é sociedade de advogados</li>
-        <li class="rv"><span class="x"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></span>Não faz a contabilidade</li>
-        <li class="rv"><span class="x"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></span>Não compra nem vende crédito</li>
-      </ul>
-    </div>
-  </section>
 </div>
 
 <!-- ============ COMO TRABALHAMOS ============ -->
 <div class="pg" data-pg="metodo" data-t="Como trabalhamos · K&amp;G Assessoria Tributária" hidden>
-  <section class="capa">
-    <img class="fundo" src="img/reuniao.jpg" alt="">
+  <section class="capa alta">
+    <img class="fundo lento" src="img/galpoes.jpg" alt="">
     <div class="veu"></div>
     <div class="wrap"><p class="rot">Como trabalhamos</p><h1>O caminho de um crédito, <em>em cinco passos.</em></h1><p class="sub">Em cada passo a empresa recebe um documento.</p></div>
   </section>
@@ -572,7 +576,7 @@ body[data-pg=contato] .chama{display:none}
       <ol class="passos">
         <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-lupa"/></svg></span><h3>Diagnóstico</h3><p>O ponto de partida, datado e assinado.</p><span class="prazo">Até 30 dias</span></li>
         <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-doc"/></svg></span><h3>Dossiê técnico</h3><p>Origem, valor, regra e grau de risco.</p><span class="prazo">Um por crédito</span></li>
-        <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-caneta"/></svg></span><h3>Autorização</h3><p>A empresa decide se usa, quando e quanto.</p><span class="prazo">Sempre por escrito</span></li>
+        <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-caneta"/></svg></span><h3>Autorização</h3><p>A empresa decide se usa, quando e quanto.</p><span class="prazo">A decisão é sua</span></li>
         <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-volta"/></svg></span><h3>Uso do crédito</h3><p>Compensação, restituição ou ressarcimento.</p><span class="prazo">Com protocolo</span></li>
         <li class="rv"><span class="b"><svg class="ico" aria-hidden="true"><use href="#i-olho"/></svg></span><h3>Acompanhamento</h3><p>Relatório mensal de cada crédito.</p><span class="prazo">Até a homologação</span></li>
       </ol>
@@ -581,56 +585,7 @@ body[data-pg=contato] .chama{display:none}
   <section class="frase olhar">
     <img class="fundo" src="img/garras.jpg" alt="" loading="lazy">
     <div class="veu"></div>
-    <div class="wrap"><blockquote class="rv">Sem a sua autorização escrita, <em>nada é transmitido.</em></blockquote></div>
-  </section>
-  <section class="bloco cinza">
-    <div class="wrap">
-      <div class="cab rv"><div><p class="rot" style="color:var(--laranja-txt)">No contrato</p><h2>Três garantias <em>por escrito.</em></h2></div></div>
-      <div class="tres">
-        <div class="cartao rv"><span class="bola"><svg class="ico" aria-hidden="true"><use href="#i-pessoas"/></svg></span><h3>Duas pessoas em cada declaração</h3><p>Uma segunda pessoa confere antes do envio.</p></div>
-        <div class="cartao rv"><span class="bola"><svg class="ico" aria-hidden="true"><use href="#i-escudo"/></svg></span><h3>Devolução se o Fisco recusar</h3><p>Honorário devolvido, corrigido pelo IPCA, em até 30 dias.</p></div>
-        <div class="cartao rv"><span class="bola"><svg class="ico" aria-hidden="true"><use href="#i-porta"/></svg></span><h3>Saída sem multa</h3><p>Aviso escrito de 30 dias. Arquivos entregues em até 10 dias.</p></div>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- ============ HONORÁRIO ============ -->
-<div class="pg" data-pg="honorario" data-t="Honorário · K&amp;G Assessoria Tributária" hidden>
-  <section class="capa">
-    <img class="fundo" src="img/aperto.jpg" alt="">
-    <div class="veu"></div>
-    <div class="wrap"><p class="rot">Honorário</p><h1>A K&amp;G ganha quando <em>o crédito é aceito.</em></h1></div>
-  </section>
-  <section class="bloco">
-    <div class="wrap">
-      <div class="quatro">
-        <div class="preco rv"><span>Rotina</span><b>Mensalidade fixa</b></div>
-        <div class="preco rv"><span>Recuperação</span><b>Percentual sobre o crédito usado</b></div>
-        <div class="preco rv"><span>Crédito recusado</span><b>Honorário devolvido</b></div>
-        <div class="preco rv"><span>Crédito não usado</span><b>Sem honorário e sem multa</b></div>
-      </div>
-    </div>
-  </section>
-  <section class="bloco cinza" style="padding-top:clamp(56px,7vw,90px)">
-    <div class="wrap calc">
-      <div class="rv">
-        <p class="rot" style="color:var(--laranja-txt)">Faça a conta</p>
-        <h2 style="margin-top:14px">Só a parte azul <em>gera honorário.</em></h2>
-        <p class="lead" style="margin-top:16px">Mova os controles e veja a base do honorário mudar.</p>
-        <p class="fonte" style="color:var(--cinza)">A devolução não alcança o crédito que a empresa usar contra a recomendação escrita do dossiê.</p>
-      </div>
-      <div class="painel rv">
-        <label class="ctrl">Quanto a empresa decidiu usar <output id="hon-uso-o" for="hon-uso">60%</output><input type="range" id="hon-uso" min="0" max="100" step="5" value="60"></label>
-        <label class="ctrl">Quanto o Fisco recusou em definitivo <output id="hon-rec-o" for="hon-rec">0%</output><input type="range" id="hon-rec" min="0" max="100" step="5" value="0"></label>
-        <div class="barra" id="hon-barra" role="img" aria-label=""><i id="b-ace"></i><i id="b-rec"></i><i id="b-nao"></i></div>
-        <ul class="leg">
-          <li><b id="l-ace">60%</b>Usado e aceito: base do honorário</li>
-          <li><b id="l-rec">0%</b>Usado e recusado: honorário devolvido</li>
-          <li><b id="l-nao">40%</b>Não usado: sem honorário</li>
-        </ul>
-      </div>
-    </div>
+    <div class="wrap"><blockquote class="rv">Sem a sua autorização, <em>nada é transmitido.</em></blockquote></div>
   </section>
 </div>
 
@@ -661,32 +616,6 @@ body[data-pg=contato] .chama{display:none}
   </section>
 </div>
 
-<!-- ============ CLIENTES ============ -->
-<div class="pg" data-pg="clientes" data-t="Clientes · K&amp;G Assessoria Tributária" hidden>
-  <section class="capa">
-    <img class="fundo lento" src="img/galpoes.jpg" alt="">
-    <div class="veu"></div>
-    <div class="wrap"><p class="rot">Clientes</p><h1>Quem já confia <em>no nosso time.</em></h1></div>
-  </section>
-  <section class="bloco escura">
-    <div class="wrap">
-      <div class="cab rv"><div><p class="rot">Portfólio</p><h2>Empresas atendidas <em>pelo nosso time.</em></h2></div></div>
-      <ul class="mural"><li class="rv"><img src="clientes/grupo-garra.png" alt="Grupo Garra" loading="lazy"></li><li class="rv"><img src="clientes/premier.png" alt="Premier Interlog" loading="lazy"></li><li class="rv"><img src="clientes/yamaha.png" alt="Yamaha" loading="lazy"></li><li class="rv"><img src="clientes/jampac.png" alt="Jampac Alimentos" loading="lazy"></li><li class="rv"><img src="clientes/sapore.png" alt="Sapore" loading="lazy"></li><li class="rv"><img src="clientes/ideal-brazil-realty.png" alt="Ideal Brazil Realty" loading="lazy"></li><li class="rv"><img src="clientes/dexohall.png" alt="Dexohall Construtora" loading="lazy"></li><li class="rv"><img src="clientes/margy.png" alt="Margy Cosméticos" loading="lazy"></li><li class="rv"><img src="clientes/transup.png" alt="TransUp Transportes" loading="lazy"></li><li class="rv"><img src="clientes/nova-dessol.png" alt="Nova Dessol" loading="lazy"></li><li class="rv"><img src="clientes/ncseg.png" alt="NCSEG" loading="lazy"></li><li class="rv"><img src="clientes/reserva-continental.png" alt="Reserva Continental" loading="lazy"></li></ul>
-    </div>
-  </section>
-  <section class="bloco">
-    <div class="wrap">
-      <div class="cab rv"><div><p class="rot" style="color:var(--laranja-txt)">Setores</p><h2>Do chão de fábrica <em>à sala da diretoria.</em></h2></div></div>
-      <div class="tiles q4">
-        <div class="tile rv"><img src="img/robo.jpg" alt="Robô em linha de produção" loading="lazy"><span class="tc"><b>Indústria</b></span></div>
-        <div class="tile rv"><img src="img/estrada.jpg" alt="Caminhão em rodovia" loading="lazy"><span class="tc"><b>Transporte e logística</b></span></div>
-        <div class="tile rv"><img src="img/obra.jpg" alt="Prédios em construção com guindastes" loading="lazy"><span class="tc"><b>Construção e imóveis</b></span></div>
-        <div class="tile rv"><img src="img/diretoria.jpg" alt="Diretoria reunida em mesa de conferência" loading="lazy"><span class="tc"><b>Serviços</b></span></div>
-      </div>
-    </div>
-  </section>
-</div>
-
 <!-- ============ QUEM SOMOS ============ -->
 <div class="pg" data-pg="quem-somos" data-t="Quem somos · K&amp;G Assessoria Tributária" hidden>
   <section class="capa alta">
@@ -699,14 +628,14 @@ body[data-pg=contato] .chama{display:none}
       <div class="cab rv"><div><p class="rot" style="color:var(--laranja-txt)">Sócios</p><h2>Quem assina <em>tem nome e rosto.</em></h2></div></div>
       <div class="socios">
         <figure class="socio rv"><img src="img/socio-tiago.jpg" alt="Tiago, sócio da K&amp;G" loading="lazy"><figcaption><b>Tiago</b><span>Sócio</span></figcaption></figure>
-        <figure class="socio rv"><img src="img/socio-james.jpg" alt="James, sócio da K&amp;G" loading="lazy"><figcaption><b>James</b><span>Sócio</span></figcaption></figure>
+        <figure class="socio rv"><img src="img/socio-james-2.jpg" alt="James, sócio da K&amp;G" loading="lazy"><figcaption><b>James</b><span>Sócio</span></figcaption></figure>
         <figure class="socio rv"><img src="img/socio-yago.jpg" alt="Yago, sócio da K&amp;G" loading="lazy"><figcaption><b>Yago</b><span>Sócio</span></figcaption></figure>
       </div>
     </div>
   </section>
   <section class="bloco cinza">
     <div class="wrap duo">
-      <figure class="foto rv"><img src="img/sala.jpg" alt="Sala de reunião do escritório" loading="lazy"><span class="tag">Alphaville</span></figure>
+      <figure class="foto rv"><img src="img/alphaville.jpg" alt="Prédios de Alphaville, em Barueri, à noite" loading="lazy"><span class="tag">Alphaville</span></figure>
       <div class="rv">
         <p class="rot" style="color:var(--laranja-txt)">Onde estamos</p>
         <h2 style="margin-top:14px">No centro comercial <em>de Alphaville.</em></h2>
@@ -781,11 +710,10 @@ body[data-pg=contato] .chama{display:none}
     <div>
       <h3>Páginas</h3>
       <ul>
+        <li><a href="#inicio">Home</a></li>
         <li><a href="#servicos">Serviços</a></li>
         <li><a href="#metodo">Como trabalhamos</a></li>
-        <li><a href="#honorario">Honorário</a></li>
         <li><a href="#reforma">Reforma tributária</a></li>
-        <li><a href="#clientes">Clientes</a></li>
         <li><a href="#quem-somos">Quem somos</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
@@ -798,14 +726,49 @@ body[data-pg=contato] .chama{display:none}
         <li>Praça das Margaridas, 60/68, Alphaville, Barueri/SP</li>
       </ul>
     </div>
-    <p class="fim">A K&amp;G não é sociedade de advogados e não presta serviços de contabilidade. Vídeos e imagens: Mixkit, acervo próprio e cenas criadas com inteligência artificial (gavião). © 2026 K &amp; G Assessoria Tributária Ltda.<br>Versão para revisão dos sócios: e-mail, telefone e domínio ainda não definidos.</p>
+    <p class="fim"><span>© 2026 K&amp;G Assessoria Tributária. Todos os direitos reservados.</span><span class="leg-l"><button type="button" id="ab-priv">Política de privacidade</button><button type="button" id="ab-cook">Cookies</button></span></p>
   </div>
 </footer>
 
+<div class="cook" id="cook" role="region" aria-label="Aviso de cookies" hidden>
+  <p><b>Cookies</b>Este site guarda apenas a sua escolha neste aviso. Cookies de medição de visitas só serão usados se você aceitar. <button type="button" id="cook-priv">Política de privacidade</button></p>
+  <div><button class="btn vaz" type="button" data-c="nao">Recusar</button><button class="btn" type="button" data-c="sim">Aceitar</button></div>
+</div>
+
+<dialog class="priv" id="priv" aria-labelledby="priv-t">
+  <button type="button" class="priv-x" id="priv-x" aria-label="Fechar"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+  <h2 id="priv-t">Política de privacidade</h2>
+  <p>A K &amp; G Assessoria Tributária Ltda., CNPJ 68.536.032/0001-40, é a responsável pelos dados tratados neste site.</p>
+  <h3>Formulário</h3>
+  <p>O pedido de diagnóstico usa nome, empresa, e-mail, telefone e a mensagem escrita por você. Esses dados servem só para responder ao pedido.</p>
+  <h3>Cookies</h3>
+  <p>O site guarda no seu navegador a escolha feita no aviso de cookies. Hoje não há cookie de medição nem de publicidade. Se isso mudar, eles só funcionarão para quem aceitar.</p>
+  <h3>Serviços de terceiros</h3>
+  <p>As letras do site são carregadas do Google e as páginas ficam hospedadas no GitHub. Esses serviços recebem dados técnicos do acesso, como o endereço IP.</p>
+  <h3>Seus direitos</h3>
+  <p>Você pode pedir acesso, correção ou exclusão dos seus dados, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018). O pedido pode ser enviado ao endereço da empresa: Praça das Margaridas, 60/68, Centro Comercial Alphaville, Barueri/SP, CEP 06453-039.</p>
+  <h3>Imagens</h3>
+  <p>Vídeos e fotos: Mixkit e acervo próprio. As cenas do gavião foram criadas com inteligência artificial. Foto de Alphaville: Marinelson Almeida, <a href="https://commons.wikimedia.org/wiki/File:Alphaville_-_Brazil_(30709821723).jpg" target="_blank" rel="noopener">Wikimedia Commons</a>, licença <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, com corte.</p>
+</dialog>
+
 <script>
+// Aviso de cookies e política de privacidade
+(function(){
+  var K='kg-cookies',c=document.getElementById('cook'),d=document.getElementById('priv'),e=null;
+  try{e=localStorage.getItem(K)}catch(x){}
+  c.hidden=!!e;
+  c.querySelectorAll('[data-c]').forEach(function(b){b.addEventListener('click',function(){try{localStorage.setItem(K,b.dataset.c)}catch(x){}c.hidden=true})});
+  function abre(){d.showModal();d.scrollTop=0}
+  document.getElementById('ab-priv').addEventListener('click',abre);
+  document.getElementById('cook-priv').addEventListener('click',abre);
+  document.getElementById('ab-cook').addEventListener('click',function(){c.hidden=false});
+  document.getElementById('priv-x').addEventListener('click',function(){d.close()});
+  d.addEventListener('click',function(ev){if(ev.target===d)d.close()});
+})();
+
 // Páginas: uma de cada vez, pelo endereço depois do #
 (function(){
-  var PG=['inicio','servicos','metodo','honorario','reforma','clientes','quem-somos','contato'];
+  var PG=['inicio','servicos','metodo','reforma','quem-somos','contato'];
   var topo=document.getElementById('topo'),mb=document.getElementById('menu-b');
   var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'}):null;
   function toca(v,on){try{if(on){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()}catch(e){}}
@@ -827,26 +790,6 @@ body[data-pg=contato] .chama{display:none}
   window.addEventListener('scroll',rola,{passive:true});
   window.addEventListener('hashchange',ir);
   ir();
-})();
-
-// Base do honorário
-(function(){
-  var uso=document.getElementById('hon-uso'),rec=document.getElementById('hon-rec');
-  function pinta(){
-    var u=+uso.value,r=Math.min(+rec.value,u);
-    if(+rec.value!==r)rec.value=r;
-    var a=u-r,n=100-u;
-    document.getElementById('hon-uso-o').textContent=u+'%';
-    document.getElementById('hon-rec-o').textContent=r+'%';
-    document.getElementById('b-ace').style.width=a+'%';
-    document.getElementById('b-rec').style.width=r+'%';
-    document.getElementById('b-nao').style.width=n+'%';
-    document.getElementById('l-ace').textContent=a+'%';
-    document.getElementById('l-rec').textContent=r+'%';
-    document.getElementById('l-nao').textContent=n+'%';
-    document.getElementById('hon-barra').setAttribute('aria-label','Usado e aceito '+a+'%, usado e recusado '+r+'%, não usado '+n+'%');
-  }
-  uso.addEventListener('input',pinta);rec.addEventListener('input',pinta);pinta();
 })();
 
 // Reforma, ano a ano
